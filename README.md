@@ -1,3 +1,4 @@
+
 1. Objetivo del negocio.
 	Resumir los datos de crecimiento de productos, las cuentas canceladas y aperturadas así como el tiempo de integracion, por medio de analisis descriptivos, para poder generar una proyección del siguiente trimestre.
 
@@ -75,3 +76,4 @@
 	La proyección es una inferencia estadistica con un grado de error conocido, por lo que no se garantiza que el resultado del modelo tenga un 100% de exactitud, ni garantiza que información no contemplada en este proyecto pudiera generar un resultado distinto.
 	Este proyecto resume, resalta información relevante y describe KPI´s pero no genera un plan de acción de forma directa ni da pautas sobre las acciones a tomar.
 	
+
