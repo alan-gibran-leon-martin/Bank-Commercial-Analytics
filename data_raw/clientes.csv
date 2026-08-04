@@ -1,0 +1,2001 @@
+IDCliente,Nombre,Estado,Region,Edad,Sexo,Segmento
+1,Juan Mateo Mondragón,San Luis Potosí,Centronorte,46,h,advance
+2,Angélica Jasso,Quintana Roo,Sureste,66,m,advance
+3,Olivia Pamela Velásquez,San Luis Potosí,Centronorte,31,m,premier
+4,Germán Cornelio Merino Becerra,Tlaxcala,Oriente,74,h,comercial
+5,Sra. Itzel Mojica,Quintana Roo,Sureste,73,m,comercial
+6,Sofía Amelia Meraz Partida,Morelos,Centrosur,28,m,comercial
+7,Lic. Cristina Domínguez,Tlaxcala,Oriente,57,h,premier
+8,Porfirio Humberto Tello Mena,Sinaloa,Noroeste,41,m,premier
+9,Dra. Leonor Iglesias,Veracruz de Ignacio de la Llave,Oriente,60,m,comercial
+10,Lic. Magdalena Ibarra,San Luis Potosí,Centronorte,45,h,comercial
+11,Mercedes Otero,Chihuahua,Noreste,46,h,premier
+12,Lucas Suárez,Puebla,Oriente,18,m,comercial
+13,Dr. Felipe Pantoja,Tlaxcala,Oriente,36,m,premier
+14,Lorena Venegas,Querétaro,Centronorte,71,m,comercial
+15,Óscar Pablo Roque,San Luis Potosí,Centronorte,34,h,comercial
+16,Alfredo Eric Sierra Cordero,Tabasco,Sureste,79,m,premier
+17,Inés Linares Esparza,Chiapas,Suroeste,34,h,comercial
+18,Zeferino José Luis Manzanares Chávez,Nuevo León,Noreste,20,m,comercial
+19,Úrsula Nieves,Guerrero,Suroeste,46,h,advance
+20,Ing. Gonzalo Mateo,Nayarit,Occidente,48,h,comercial
+21,Uriel Óliver Patiño,Oaxaca,Suroeste,28,m,advance
+22,David Escobedo,Aguascalientes,Centronorte,66,h,premier
+23,Sra. Carla Ferrer,San Luis Potosí,Centronorte,18,h,comercial
+24,Angélica Eva Carbajal,Veracruz de Ignacio de la Llave,Oriente,39,h,advance
+25,Luis Manuel Mercado,Durango,Noroeste,18,h,premier
+26,Elisa Muñiz Casares,Chiapas,Suroeste,58,h,advance
+27,Rosario Mercedes Villegas,Zacatecas,Centronorte,38,m,advance
+28,Elena Gutiérrez Corona,México,Centrosur,24,h,advance
+29,Esteban Francisco Javier de León,Baja California Sur,Noroeste,83,h,comercial
+30,Juana Mateo Sáenz,Nuevo León,Noreste,73,m,comercial
+31,Zacarías Baca,Campeche,Sureste,83,h,premier
+32,Dr. Darío Prieto,Michoacán de Ocampo,Occidente,77,m,advance
+33,Alvaro Federico Zedillo,Coahuila de Zaragoza,Noreste,29,h,premier
+34,Beatriz Sara Partida Ferrer,Quintana Roo,Sureste,21,h,advance
+35,Srita. Silvia Rodarte,Querétaro,Centronorte,72,h,advance
+36,Óliver Holguín Ureña,Distrito Federal,Centrosur,70,h,comercial
+37,Socorro Noelia Ocampo,Tamaulipas,Noreste,45,h,premier
+38,Ing. Pablo Berríos,Morelos,Centrosur,47,m,premier
+39,Alta  Gracia Cedillo,Nayarit,Occidente,55,m,advance
+40,Víctor Merino Meraz,Distrito Federal,Centrosur,47,h,premier
+41,Margarita Sepúlveda,Michoacán de Ocampo,Occidente,36,m,premier
+42,Iván Marco Antonio Granados Naranjo,Zacatecas,Centronorte,81,h,premier
+43,Karina Sandra Granado Orta,Zacatecas,Centronorte,33,h,premier
+44,Nadia Balderas Ávalos,Coahuila de Zaragoza,Noreste,21,m,comercial
+45,Silvano Serafín Pineda,Coahuila de Zaragoza,Noreste,33,h,comercial
+46,Alejandro Puente Sarabia,Distrito Federal,Centrosur,26,m,comercial
+47,Carla Corrales,Tlaxcala,Oriente,77,h,premier
+48,Lic. Marisol Rocha,Veracruz de Ignacio de la Llave,Oriente,54,h,comercial
+49,Felix Alonso Lira Almonte,Sinaloa,Noroeste,66,m,premier
+50,Eloy Solorio Cordero,Hidalgo,Centrosur,20,h,premier
+51,Cornelio Loya Palomo,Nayarit,Occidente,68,m,comercial
+52,Arturo Olivo,Hidalgo,Centrosur,20,m,advance
+53,Nayeli Rangel,Sinaloa,Noroeste,40,h,premier
+54,Ing. Rolando Aponte,Morelos,Centrosur,75,m,comercial
+55,Sr. Andrés Mercado,Chiapas,Suroeste,41,m,advance
+56,Luis Miguel Carrillo Peres,Sinaloa,Noroeste,37,h,advance
+57,Josefina Esquibel Loera,San Luis Potosí,Centronorte,21,m,advance
+58,Teresa Ulloa Ojeda,Quintana Roo,Sureste,59,m,comercial
+59,Eugenio Hernán Olmos,Guanajuato,Centronorte,61,m,premier
+60,Federico Uribe,Baja California Sur,Noroeste,55,h,advance
+61,Serafín Ávalos Blanco,Colima,Occidente,28,m,advance
+62,Araceli Asunción Zaragoza Cabán,Veracruz de Ignacio de la Llave,Oriente,21,h,advance
+63,Perla Leiva,Jalisco,Occidente,41,h,advance
+64,Raquel González Castillo,Jalisco,Occidente,78,h,comercial
+65,Lilia Elena Borrego Cortez,Veracruz de Ignacio de la Llave,Oriente,50,m,premier
+66,Lic. Verónica Ulibarri,Chihuahua,Noreste,45,m,advance
+67,Lic. Andrés Trejo,Nuevo León,Noreste,63,m,advance
+68,Eduardo Caraballo,Tabasco,Sureste,34,m,comercial
+69,Araceli Nadia Valles Zúñiga,Michoacán de Ocampo,Occidente,74,m,advance
+70,Jacobo Claudio Haro Zambrano,Coahuila de Zaragoza,Noreste,38,m,advance
+71,Dolores Francisca Mora,Veracruz de Ignacio de la Llave,Oriente,22,h,advance
+72,José Manuél Luis Manuel Leyva,Michoacán de Ocampo,Occidente,66,h,comercial
+73,Lourdes Bañuelos Meza,Hidalgo,Centrosur,30,m,premier
+74,Karla Silvia Orta Peralta,Guanajuato,Centronorte,28,h,comercial
+75,Pilar Pilar Cornejo,Sinaloa,Noroeste,18,h,comercial
+76,Mariano David Rael Perales,Quintana Roo,Sureste,33,m,advance
+77,José Manuél Reynaldo Villarreal,Distrito Federal,Centrosur,70,h,comercial
+78,Ing. Carmen Crespo,Hidalgo,Centrosur,85,m,advance
+79,Carlos José Eduardo Alarcón,Chiapas,Suroeste,38,m,advance
+80,Luis Parra,Sonora,Noroeste,53,m,advance
+81,Ing. Agustín Pérez,Guerrero,Suroeste,85,h,comercial
+82,Sr. Timoteo Ávalos,Chiapas,Suroeste,57,h,premier
+83,Nicolás Fernando Ibarra Ávila,Morelos,Centrosur,78,m,premier
+84,David Carlos Munguía,Guanajuato,Centronorte,84,h,comercial
+85,Dr. Héctor Bañuelos,Chihuahua,Noreste,50,h,premier
+86,Mónica Socorro Bravo Corrales,Zacatecas,Centronorte,25,h,comercial
+87,Lic. Camila Villalobos,Quintana Roo,Sureste,77,h,premier
+88,Guillermina Laboy Casárez,Guanajuato,Centronorte,19,h,premier
+89,Sra. Esparta Anguiano,Aguascalientes,Centronorte,27,m,premier
+90,Gabriel Luis Caballero Acevedo,Nuevo León,Noreste,50,h,premier
+91,María Eugenia Catalina Madrigal,Tamaulipas,Noreste,64,m,advance
+92,Natalia Sánchez,Chiapas,Suroeste,27,m,advance
+93,Noemí Cristina Bustos Tórrez,Querétaro,Centronorte,69,m,premier
+94,Dr. Oswaldo Cortez,Querétaro,Centronorte,73,h,premier
+95,Carlos Padrón,Hidalgo,Centrosur,30,h,advance
+96,Srita. Ana María Osorio,Chiapas,Suroeste,57,h,advance
+97,Bruno Evelio de Jesús Cintrón,Chihuahua,Noreste,28,h,premier
+98,Lic. Ricardo Posada,Chiapas,Suroeste,75,m,premier
+99,Abraham Alcaraz,Campeche,Sureste,67,h,premier
+100,Manuel Tijerina,Chiapas,Suroeste,50,h,comercial
+101,Esteban Montes,Veracruz de Ignacio de la Llave,Oriente,56,h,advance
+102,Elias Timoteo Caballero Leiva,Guerrero,Suroeste,32,m,premier
+103,Sara María Luisa Mata Caraballo,Sonora,Noroeste,60,m,advance
+104,Bruno Fernández,Chiapas,Suroeste,82,m,premier
+105,Adalberto Octavio Villalobos Vélez,Distrito Federal,Centrosur,31,h,premier
+106,Alma Cristina Salinas,Guerrero,Suroeste,40,h,advance
+107,Óliver Medina Rosado,Morelos,Centrosur,43,h,premier
+108,Judith Francisca Montemayor,Campeche,Sureste,27,h,advance
+109,Wilfrido Ybarra Villa,Baja California Sur,Noroeste,40,h,premier
+110,Benjamín Cortés Mireles,Chihuahua,Noreste,50,m,comercial
+111,Miguel Marcos Ávalos,Tabasco,Sureste,59,h,comercial
+112,Asunción Madera,Baja California Sur,Noroeste,74,m,comercial
+113,Vicente Antonio Peres Bermúdez,Tlaxcala,Oriente,41,m,advance
+114,Graciela Elsa Tórrez Cotto,Coahuila de Zaragoza,Noreste,53,h,advance
+115,Estela Ivonne Rentería,Jalisco,Occidente,58,h,premier
+116,Rosa Wendolin Grijalva Barragán,Campeche,Sureste,83,m,advance
+117,Sra. Débora Vaca,Nuevo León,Noreste,25,m,comercial
+118,Leonor Matos,San Luis Potosí,Centronorte,25,h,comercial
+119,Pilar Orellana,Distrito Federal,Centrosur,50,h,comercial
+120,Pablo Zacarías Ponce Vega,Baja California,Noroeste,39,h,premier
+121,Jaime Enrique Mena Quiroz,Coahuila de Zaragoza,Noreste,77,m,comercial
+122,Ing. Lorena Téllez,Jalisco,Occidente,68,m,advance
+123,Sr. Alfonso Padilla,Michoacán de Ocampo,Occidente,69,m,premier
+124,Teresa Luz Tórrez,Tamaulipas,Noreste,45,m,premier
+125,Ing. Reina Caraballo,Jalisco,Occidente,74,h,premier
+126,Adriana Florencia Cruz Estrada,Chihuahua,Noreste,56,m,premier
+127,Delia Escalante Durán,Sinaloa,Noroeste,80,h,advance
+128,Elsa González,Yucatán,Sureste,30,h,premier
+129,Luis Manuel Pedraza Beltrán,Yucatán,Sureste,66,h,advance
+130,Julia Pamela de la Rosa Nieves,Morelos,Centrosur,67,h,premier
+131,Arcelia Isabel Leyva,Colima,Occidente,45,m,comercial
+132,Felipe Ramón Jiménez,Colima,Occidente,72,h,advance
+133,Srita. Norma Amador,Zacatecas,Centronorte,47,h,advance
+134,Luisa Porras,Jalisco,Occidente,18,h,advance
+135,Oswaldo Benjamín Sosa Hurtado,Nuevo León,Noreste,26,h,advance
+136,Salvador Silvano Roque Rivera,México,Centrosur,39,m,premier
+137,Bernardo Palomo Burgos,Tabasco,Sureste,39,h,comercial
+138,Leonel Ceballos,Oaxaca,Suroeste,79,h,premier
+139,Srita. Martha Quiñones,Baja California,Noroeste,25,h,advance
+140,Antonio Ontiveros,Chiapas,Suroeste,47,h,advance
+141,Armando Viera Mejía,Yucatán,Sureste,36,h,comercial
+142,Teodoro Ángel Muñoz Gálvez,Chiapas,Suroeste,83,m,premier
+143,Vicente Longoria,Quintana Roo,Sureste,51,h,comercial
+144,Felipe Díaz Jaramillo,Guanajuato,Centronorte,85,h,advance
+145,Srita. María Cristina Orosco,Campeche,Sureste,49,h,advance
+146,Ing. Rubén Posada,Oaxaca,Suroeste,74,m,advance
+147,Irene Caridad Muro,Chihuahua,Noreste,59,h,premier
+148,Santiago Timoteo Arellano,Quintana Roo,Sureste,59,h,premier
+149,Paola Alvarez,Guanajuato,Centronorte,27,h,comercial
+150,David Riojas,Tamaulipas,Noreste,36,h,premier
+151,Raquel Eugenia Vega,Puebla,Oriente,52,h,comercial
+152,Cristina Padrón Gonzales,Nayarit,Occidente,39,h,comercial
+153,Sr. Javier Alvarez,Sonora,Noroeste,49,m,premier
+154,Amador Carlos Bustos Casares,Tabasco,Sureste,46,m,comercial
+155,Aldo Ornelas,Jalisco,Occidente,42,h,premier
+156,Lic. Camilo Godoy,Quintana Roo,Sureste,63,m,comercial
+157,Lic. Isaac Cepeda,Yucatán,Sureste,78,h,premier
+158,Marcos Jorge Luis de la O,Zacatecas,Centronorte,42,h,comercial
+159,Fernando Óliver Oquendo,Baja California,Noroeste,72,h,comercial
+160,Silvano Guillermo Solorzano,Durango,Noroeste,28,m,comercial
+161,Isaac Caldera Almaraz,Puebla,Oriente,72,m,premier
+162,Rebeca Nadia Uribe Arroyo,México,Centrosur,85,m,premier
+163,Guillermo Jacinto Figueroa,Distrito Federal,Centrosur,54,m,comercial
+164,Mauro Alejandro Farías Méndez,Tamaulipas,Noreste,55,h,premier
+165,Dra. María Cristina Gamez,Chiapas,Suroeste,52,h,advance
+166,Mauricio Gaitán,Tamaulipas,Noreste,21,h,premier
+167,Eugenio Leyva Valverde,Coahuila de Zaragoza,Noreste,67,m,comercial
+168,Hilda Barraza,Aguascalientes,Centronorte,36,m,comercial
+169,Lic. Emiliano Fuentes,Guanajuato,Centronorte,32,m,advance
+170,Arturo Jonás Candelaria Quiñones,Michoacán de Ocampo,Occidente,25,h,comercial
+171,Samuel Enrique Téllez Bonilla,Colima,Occidente,83,m,advance
+172,Rafaél Pascual Navarrete,Chiapas,Suroeste,66,m,premier
+173,Srita. Noemí Ceja,Sinaloa,Noroeste,27,h,advance
+174,Alma Carla Esquibel,Baja California,Noroeste,65,m,comercial
+175,José Carlos Hernández,Guerrero,Suroeste,72,h,advance
+176,Ing. René Véliz,Tamaulipas,Noreste,40,m,advance
+177,Eduardo Vicente Mateo Gaona,Colima,Occidente,21,h,comercial
+178,Andrea Eva Carrión,Guerrero,Suroeste,27,h,comercial
+179,Mateo Adán Cadena,México,Centrosur,24,h,comercial
+180,Josefina Minerva López Holguín,Nuevo León,Noreste,45,h,premier
+181,Gregorio Eloy Gaona,Baja California,Noroeste,57,h,comercial
+182,Jorge Clemente Lucio Bermúdez,Sinaloa,Noroeste,77,m,comercial
+183,Daniel Cabrera,Chihuahua,Noreste,50,h,comercial
+184,Ilse Mireles Abreu,Yucatán,Sureste,28,h,premier
+185,Hernán Camilo Pacheco,Distrito Federal,Centrosur,47,m,advance
+186,Vanesa Pamela Ávalos,Aguascalientes,Centronorte,63,h,premier
+187,Ricardo Rufino Olivera,Nayarit,Occidente,23,h,premier
+188,Dulce María Frida Botello Peres,Sonora,Noroeste,76,m,advance
+189,Lorena Granados,Quintana Roo,Sureste,36,h,advance
+190,Eric Mario Menéndez Echeverría,Tlaxcala,Oriente,53,h,comercial
+191,Ing. Diana Lira,Puebla,Oriente,46,m,comercial
+192,Amador Zarate,Tamaulipas,Noreste,27,m,comercial
+193,Ing. María Elena Hernandes,Nuevo León,Noreste,41,m,comercial
+194,Lic. Guillermina Gaytán,Colima,Occidente,57,h,advance
+195,Ruby Frida Regalado Carmona,Baja California Sur,Noroeste,45,m,premier
+196,Jorge Cristobal Trejo Covarrubias,Michoacán de Ocampo,Occidente,40,h,comercial
+197,Wilfrido Ernesto Canales,Querétaro,Centronorte,44,h,premier
+198,Wendolin Córdova,Jalisco,Occidente,22,h,comercial
+199,Lic. Sergio Beltrán,Puebla,Oriente,52,h,comercial
+200,Karla Molina,Jalisco,Occidente,81,h,premier
+201,Sonia Blanco,Puebla,Oriente,75,m,comercial
+202,Ramiro Armando Torres,Durango,Noroeste,46,h,advance
+203,Héctor Trejo,Campeche,Sureste,18,h,premier
+204,Pascual Gaona,Quintana Roo,Sureste,72,h,advance
+205,David Salvador Rodríguez,Querétaro,Centronorte,34,m,comercial
+206,Gabriela Estefanía Bonilla,Oaxaca,Suroeste,62,m,advance
+207,Fernando Carrero,Campeche,Sureste,52,m,advance
+208,Abraham Germán Romero,Durango,Noroeste,55,h,comercial
+209,Claudio Limón,Nayarit,Occidente,29,h,advance
+210,Lic. Beatriz de la Garza,Tabasco,Sureste,32,h,comercial
+211,Cornelio Jaime Ozuna Flórez,Campeche,Sureste,36,m,comercial
+212,Yuridia Sofía Mireles,Coahuila de Zaragoza,Noreste,32,h,comercial
+213,Manuel Romero,Campeche,Sureste,55,h,advance
+214,Carolina Silvia Madera Pedroza,Morelos,Centrosur,63,m,premier
+215,Martín Gilberto Hernandes,Guanajuato,Centronorte,23,h,comercial
+216,Leonel José María Barraza,Querétaro,Centronorte,76,h,advance
+217,Sr. Martín Angulo,Campeche,Sureste,84,m,advance
+218,Sandra Villareal,Guanajuato,Centronorte,80,m,advance
+219,Elisa Chávez Córdova,Zacatecas,Centronorte,72,h,comercial
+220,Zacarías Armando Pedroza,Aguascalientes,Centronorte,74,h,premier
+221,Adalberto Eduardo Hurtado,Nuevo León,Noreste,35,h,advance
+222,Sonia Arenas Mireles,San Luis Potosí,Centronorte,41,m,comercial
+223,Nelly Campos,Campeche,Sureste,28,h,premier
+224,Vanesa Hilda Medrano Anguiano,Guerrero,Suroeste,40,m,premier
+225,Abigail Diana Baeza,Morelos,Centrosur,36,m,premier
+226,Lic. Juana Enríquez,San Luis Potosí,Centronorte,83,m,premier
+227,Elvira Trinidad Enríquez,Guanajuato,Centronorte,80,h,premier
+228,Jaime Felix Cabrera Armas,Nuevo León,Noreste,49,m,premier
+229,Lorenzo Felix Lemus Lugo,Nayarit,Occidente,29,h,premier
+230,Óscar Alberto Palacios Moya,Jalisco,Occidente,75,h,comercial
+231,Sr. Iván Meza,Morelos,Centrosur,21,m,comercial
+232,Aida María del Carmen Salcedo,San Luis Potosí,Centronorte,47,h,advance
+233,Elvia Arias,Guerrero,Suroeste,24,h,premier
+234,Elsa Rolón Aguirre,Coahuila de Zaragoza,Noreste,58,h,premier
+235,Minerva Romo,Veracruz de Ignacio de la Llave,Oriente,60,h,advance
+236,Pablo José Luis Casares Barrios,Tlaxcala,Oriente,83,h,advance
+237,Cristian Darío Ocasio,Tamaulipas,Noreste,23,m,advance
+238,Virginia Nancy Almonte Hernández,Coahuila de Zaragoza,Noreste,77,m,advance
+239,Salvador Rosario,México,Centrosur,58,m,comercial
+240,Cornelio Emilio Sáenz Mireles,Colima,Occidente,66,h,premier
+241,Ing. Mateo Bueno,Tamaulipas,Noreste,19,m,advance
+242,Lic. Octavio Barraza,Yucatán,Sureste,28,m,premier
+243,María Eugenia Orozco Madrid,Chiapas,Suroeste,43,h,comercial
+244,Maximiliano Genaro Matos Vargas,Nuevo León,Noreste,40,m,premier
+245,Flavio Ignacio Méndez Almonte,Tamaulipas,Noreste,18,m,premier
+246,Sra. Dalia Lovato,Tamaulipas,Noreste,81,h,advance
+247,Natalia Elizondo,Nuevo León,Noreste,26,m,comercial
+248,Lic. Manuel Tapia,México,Centrosur,53,m,comercial
+249,Pascual Cantú Loera,Hidalgo,Centrosur,31,h,advance
+250,Dr. Leonel Mireles,Jalisco,Occidente,25,h,premier
+251,Paulina Moreno Chavarría,Oaxaca,Suroeste,57,h,comercial
+252,Sr. Arturo Gálvez,Michoacán de Ocampo,Occidente,68,m,comercial
+253,Irene Antonia Solano,Baja California Sur,Noroeste,45,m,premier
+254,Dra. Marcela Carmona,Baja California Sur,Noroeste,85,m,comercial
+255,Carlota Mercedes Montes Heredia,Sonora,Noroeste,42,m,comercial
+256,Octavio Gregorio Acosta Terrazas,Baja California,Noroeste,44,h,comercial
+257,Marisol Anaya,Yucatán,Sureste,32,m,comercial
+258,Patricia Martínez,Veracruz de Ignacio de la Llave,Oriente,36,h,advance
+259,Daniela Reina Arias Iglesias,Distrito Federal,Centrosur,29,m,comercial
+260,Nicolás Jaime Malave,Zacatecas,Centronorte,71,h,comercial
+261,Eric Alcántar Concepción,Puebla,Oriente,70,h,premier
+262,Iván Gerardo Figueroa,Tlaxcala,Oriente,71,m,premier
+263,Timoteo Cornelio Loera,Nayarit,Occidente,34,m,comercial
+264,Anel Eloisa Reynoso Ávalos,Distrito Federal,Centrosur,76,m,comercial
+265,Antonio Madrid Alba,Nayarit,Occidente,61,h,premier
+266,Lic. Alfonso Ocasio,Hidalgo,Centrosur,64,h,premier
+267,Srita. María del Carmen Hernandes,Baja California,Noroeste,48,h,advance
+268,Porfirio Bustamante,Zacatecas,Centronorte,46,m,comercial
+269,Ing. Lucía Espinal,Oaxaca,Suroeste,24,m,comercial
+270,Marcela Silvia Solorio,Baja California Sur,Noroeste,45,h,advance
+271,Helena Lilia Uribe,Jalisco,Occidente,66,h,advance
+272,Javier Jacinto Mares Manzanares,Morelos,Centrosur,72,m,comercial
+273,Ing. Barbara Brito,Colima,Occidente,38,m,advance
+274,Diego Reyes Rico,Zacatecas,Centronorte,23,m,advance
+275,Esmeralda Rojo Malave,Distrito Federal,Centrosur,73,h,comercial
+276,Jorge Luis Solorio,Oaxaca,Suroeste,70,m,comercial
+277,Inés Viera,Tamaulipas,Noreste,70,m,premier
+278,Jaime Gonzalo Huerta,Sinaloa,Noroeste,60,m,premier
+279,Guadalupe Martha Alcaraz,Chihuahua,Noreste,33,h,premier
+280,Paulina Alcaraz,Guanajuato,Centronorte,64,h,comercial
+281,María Luisa Fabiola Carrero Barraza,San Luis Potosí,Centronorte,26,h,advance
+282,Lic. Héctor Mojica,Tabasco,Sureste,30,h,advance
+283,Arcelia Patricia Palomo Hidalgo,Quintana Roo,Sureste,71,m,premier
+284,Lucas Daniel Ramos Valdez,Colima,Occidente,48,m,premier
+285,Ing. Alicia Chapa,Sonora,Noroeste,24,h,advance
+286,Mayte Razo Suárez,Tamaulipas,Noreste,27,m,premier
+287,Claudio Corona,Guerrero,Suroeste,69,h,premier
+288,Alicia Abril Laureano,Quintana Roo,Sureste,71,h,premier
+289,Srita. Leticia Patiño,San Luis Potosí,Centronorte,79,h,advance
+290,Anel Soliz Baeza,Distrito Federal,Centrosur,56,m,advance
+291,Gonzalo Durán,Oaxaca,Suroeste,37,h,advance
+292,Jesús Arturo Pelayo Cervantes,Yucatán,Sureste,41,m,advance
+293,Estela Calvillo Ornelas,Tlaxcala,Oriente,72,h,comercial
+294,Citlali Victoria Toledo Carrillo,Guerrero,Suroeste,41,h,comercial
+295,Cynthia Anabel Valles,Zacatecas,Centronorte,84,h,advance
+296,Elsa Marcela Ávalos Orosco,Colima,Occidente,68,m,comercial
+297,Francisca Gonzales,Jalisco,Occidente,52,m,advance
+298,Lilia Murillo,Morelos,Centrosur,73,m,advance
+299,Fidel Sepúlveda,Michoacán de Ocampo,Occidente,36,h,advance
+300,Amelia Daniela Escobar,Puebla,Oriente,83,h,advance
+301,Iván Jerónimo Zelaya Serna,Distrito Federal,Centrosur,53,m,premier
+302,Modesto Melgar,Chihuahua,Noreste,80,m,premier
+303,Srita. Estela Gonzales,Baja California,Noroeste,36,h,comercial
+304,Sr. Abelardo Cadena,Puebla,Oriente,68,h,premier
+305,Federico Luis Miguel Niño,Jalisco,Occidente,68,h,advance
+306,Anabel Abigail Ibarra Bahena,Oaxaca,Suroeste,22,h,comercial
+307,Abigail Esparta Delgado López,San Luis Potosí,Centronorte,35,m,premier
+308,Asunción Martínez Saucedo,Nuevo León,Noreste,78,m,premier
+309,Karina Mena Chávez,Nayarit,Occidente,73,m,premier
+310,Marisela Luisa Ávila Pichardo,Baja California,Noroeste,52,h,advance
+311,Germán Arteaga Melgar,Quintana Roo,Sureste,60,m,comercial
+312,José Manuél Diego Gonzales,Durango,Noroeste,52,h,comercial
+313,Rubén Javier Arias Mora,Colima,Occidente,42,h,comercial
+314,Bruno Matos,Baja California,Noroeste,71,m,comercial
+315,María Estefanía Farías,Guanajuato,Centronorte,48,m,comercial
+316,Esteban David Quiñónez Alcántar,Jalisco,Occidente,38,m,premier
+317,Sr. Jorge Luis Soliz,Yucatán,Sureste,38,m,advance
+318,Pascual Timoteo Tórrez,Tamaulipas,Noreste,19,m,premier
+319,Aurora María del Carmen Estrada,Sinaloa,Noroeste,82,m,comercial
+320,Zoé Juana Lucio Cano,Morelos,Centrosur,52,h,premier
+321,Sandra Arteaga Santiago,Michoacán de Ocampo,Occidente,49,m,comercial
+322,Abigail Robledo Urbina,Tabasco,Sureste,47,h,premier
+323,Ing. Anel Casares,Durango,Noroeste,61,h,advance
+324,Luis Miguel Abraham Rosales,Colima,Occidente,44,h,premier
+325,Susana Cepeda Aranda,México,Centrosur,30,m,premier
+326,Evelio Renato Guillen,Sinaloa,Noroeste,54,m,premier
+327,Guillermo Pantoja,Puebla,Oriente,64,h,advance
+328,Pablo Mateo,Distrito Federal,Centrosur,32,h,premier
+329,Antonio Ángel Cedillo Aguilar,San Luis Potosí,Centronorte,38,m,comercial
+330,Violeta Garza,Jalisco,Occidente,70,h,premier
+331,Aurelio Gilberto Calderón Barraza,Campeche,Sureste,29,m,comercial
+332,Evelio Óscar Montemayor,Oaxaca,Suroeste,50,m,premier
+333,Ing. Irene Solano,Oaxaca,Suroeste,70,m,comercial
+334,Reina Bianca Carvajal Almanza,Durango,Noroeste,48,h,premier
+335,Sra. Antonia Hidalgo,Quintana Roo,Sureste,76,h,comercial
+336,Cynthia Estefanía Mondragón,Chiapas,Suroeste,77,m,premier
+337,Adela Margarita Beltrán,San Luis Potosí,Centronorte,42,m,advance
+338,Ing. Maximiliano Soria,Chihuahua,Noreste,43,m,advance
+339,Isaac Muñiz Cardona,Guerrero,Suroeste,69,h,comercial
+340,Yuridia Lucio Martínez,Jalisco,Occidente,38,m,premier
+341,Sergio Fidel Torres,Nuevo León,Noreste,40,h,advance
+342,Gustavo Samuel Batista Zavala,Guanajuato,Centronorte,71,h,premier
+343,Sr. Enrique Gómez,Zacatecas,Centronorte,31,h,advance
+344,María Eugenia Jasso,Morelos,Centrosur,65,m,premier
+345,Ing. Homero Meléndez,Querétaro,Centronorte,50,h,premier
+346,Ing. Barbara Cardona,Sonora,Noroeste,51,m,advance
+347,Alberto Gilberto Cepeda Raya,Querétaro,Centronorte,82,m,advance
+348,Ing. Víctor Valverde,Baja California Sur,Noroeste,44,h,premier
+349,Lilia Vergara,Tabasco,Sureste,58,h,advance
+350,Patricio Mario Pabón Valles,Colima,Occidente,35,h,comercial
+351,Dolores Diana Tejada Hidalgo,Hidalgo,Centrosur,69,m,comercial
+352,Vicente Farías Covarrubias,Michoacán de Ocampo,Occidente,71,m,advance
+353,Humberto Lira Pacheco,San Luis Potosí,Centronorte,67,h,premier
+354,Antonio Alcántar,Campeche,Sureste,27,h,comercial
+355,Rosario Martha Alvarez,Baja California Sur,Noroeste,40,m,advance
+356,Dr. Wilfrido Galarza,México,Centrosur,74,m,comercial
+357,Tania Lucía Samaniego,Nuevo León,Noreste,75,h,premier
+358,Paulina Nadia Luna Pabón,Sinaloa,Noroeste,65,h,premier
+359,María Teresa Marisol Valenzuela Méndez,Baja California Sur,Noroeste,34,m,comercial
+360,Zacarías Ponce,Durango,Noroeste,71,h,premier
+361,Lic. Oswaldo Maldonado,Chihuahua,Noreste,29,m,premier
+362,Teresa Laura Cervantes,Chiapas,Suroeste,43,m,comercial
+363,Raquel Hermelinda Galarza Mojica,Jalisco,Occidente,49,m,premier
+364,Cecilia Navarro,Oaxaca,Suroeste,31,h,premier
+365,Barbara Minerva Pichardo Benavídez,Morelos,Centrosur,18,m,advance
+366,Sra. Dalia Pantoja,Nuevo León,Noreste,74,m,advance
+367,Lic. Amador de la Crúz,San Luis Potosí,Centronorte,23,h,comercial
+368,Miguel Bustamante,Morelos,Centrosur,34,h,premier
+369,Karina Murillo Zayas,Morelos,Centrosur,21,m,comercial
+370,Silvia Pamela Aparicio Jasso,Chiapas,Suroeste,28,m,premier
+371,Pascual Lebrón,Nayarit,Occidente,21,m,comercial
+372,Itzel Robledo,Hidalgo,Centrosur,63,h,comercial
+373,Julio César Alfaro Ontiveros,Morelos,Centrosur,38,h,comercial
+374,Sessa Mojica Villagómez,Durango,Noroeste,72,h,comercial
+375,Omar Jaimes Collazo,Chiapas,Suroeste,77,m,premier
+376,Ana Luisa Ana Luisa Monroy,Morelos,Centrosur,37,h,premier
+377,Inés Rico Díaz,Yucatán,Sureste,78,m,premier
+378,Luisa de Jesús,Guanajuato,Centronorte,63,h,advance
+379,Mario Emiliano Partida,Zacatecas,Centronorte,51,m,advance
+380,Sr. Wilfrido Baca,Colima,Occidente,58,m,advance
+381,Armando Jacobo Montes Granado,Sonora,Noroeste,38,h,comercial
+382,Julio Felix Olivo Terrazas,Zacatecas,Centronorte,53,m,premier
+383,Elvira Sanches,Durango,Noroeste,81,h,advance
+384,Citlali Fabiola Lara Casanova,Jalisco,Occidente,18,h,advance
+385,María Cristina Perales Manzanares,Chihuahua,Noreste,50,m,advance
+386,Dra. Irene Arreola,Tlaxcala,Oriente,79,h,advance
+387,Alfredo Huerta Zapata,México,Centrosur,47,m,advance
+388,Lic. Ilse Murillo,Chiapas,Suroeste,82,h,advance
+389,Dr. Felix Altamirano,Tlaxcala,Oriente,39,m,advance
+390,Ángela Wendolin de Jesús Murillo,Baja California Sur,Noroeste,33,m,premier
+391,Espartaco Gonzales Solorio,Tlaxcala,Oriente,62,m,comercial
+392,Felix Monroy,México,Centrosur,68,h,comercial
+393,Sofía Mónica Marroquín,Veracruz de Ignacio de la Llave,Oriente,63,m,premier
+394,María Teresa Linda Trejo,Tamaulipas,Noreste,64,m,premier
+395,Barbara Cisneros,Querétaro,Centronorte,73,h,comercial
+396,Guadalupe Rosalia Murillo de Anda,Nayarit,Occidente,32,h,premier
+397,Jonás Romo Adame,Tabasco,Sureste,79,h,advance
+398,Sr. Renato Zedillo,Sonora,Noroeste,42,h,premier
+399,Renato Zambrano,Michoacán de Ocampo,Occidente,65,m,comercial
+400,Catalina Lerma Méndez,Veracruz de Ignacio de la Llave,Oriente,66,m,advance
+401,Lic. Víctor Esquivel,Chihuahua,Noreste,76,m,premier
+402,Serafín Campos,Chihuahua,Noreste,42,m,comercial
+403,Timoteo Galindo Reyes,México,Centrosur,41,m,comercial
+404,Cecilia Guzmán Verduzco,Jalisco,Occidente,82,h,comercial
+405,Germán Joaquín Angulo Alonso,Hidalgo,Centrosur,57,m,comercial
+406,Francisco Javier Toledo,Tabasco,Sureste,64,h,advance
+407,Patricio Armendáriz,Guerrero,Suroeste,18,m,advance
+408,María Casillas,Tamaulipas,Noreste,43,m,comercial
+409,Guillermina Ana Luisa Quintana Cavazos,Oaxaca,Suroeste,58,m,comercial
+410,Elena Nadia Venegas,Oaxaca,Suroeste,62,h,comercial
+411,Patricia Berta Roldán Rivera,Aguascalientes,Centronorte,48,m,comercial
+412,Teresa Beatriz Iglesias,Puebla,Oriente,80,h,premier
+413,Diana Ariadna Benavídez Urbina,Baja California Sur,Noroeste,56,h,advance
+414,Héctor Pedraza Valdivia,Campeche,Sureste,18,m,premier
+415,Rufino José María Quiroz,Distrito Federal,Centrosur,46,h,comercial
+416,Lic. Isabela Vela,Campeche,Sureste,84,h,premier
+417,Juan Gálvez,Michoacán de Ocampo,Occidente,79,m,advance
+418,Samuel Sandoval,Zacatecas,Centronorte,77,h,comercial
+419,Leonor Elisa Sepúlveda,Querétaro,Centronorte,36,h,advance
+420,Elvia Quiñónez Suárez,Durango,Noroeste,75,m,comercial
+421,Ofelia Meraz Alfaro,Nuevo León,Noreste,41,h,comercial
+422,Dolores Mercado Solorio,Sonora,Noroeste,68,m,premier
+423,Dra. Liliana Baeza,Jalisco,Occidente,32,h,advance
+424,Dra. Helena Robles,Chihuahua,Noreste,57,m,comercial
+425,Salvador Lorenzo Peres Sauceda,Nayarit,Occidente,47,m,premier
+426,Jaqueline Clara Verduzco,Baja California Sur,Noroeste,31,h,advance
+427,Pilar Carreón Gutiérrez,Tamaulipas,Noreste,47,m,advance
+428,Lucas Isaac Márquez Lomeli,Jalisco,Occidente,23,m,advance
+429,Ángela Rosa Alvarez,Querétaro,Centronorte,24,m,premier
+430,Hugo José Eduardo Ceja,Sinaloa,Noroeste,49,m,premier
+431,Trinidad Angulo,Oaxaca,Suroeste,59,h,comercial
+432,Isabel Cortez Sáenz,Coahuila de Zaragoza,Noreste,22,h,advance
+433,Virginia Raquel Cotto Sotelo,Jalisco,Occidente,73,m,advance
+434,José Carlos Ruelas,Chihuahua,Noreste,46,m,premier
+435,Pascual Antonio Santiago,Coahuila de Zaragoza,Noreste,38,h,premier
+436,Amador José Eduardo Nieves,Guanajuato,Centronorte,61,m,comercial
+437,Alejandro Felix Morales Feliciano,Morelos,Centrosur,47,h,comercial
+438,Srita. Gabriela Loera,Durango,Noroeste,44,h,premier
+439,Jaqueline Suárez,Michoacán de Ocampo,Occidente,69,h,comercial
+440,Delia Carrero Aguirre,Oaxaca,Suroeste,62,h,comercial
+441,Eduardo Díaz,Aguascalientes,Centronorte,38,m,comercial
+442,Teodoro Córdova,Veracruz de Ignacio de la Llave,Oriente,44,h,premier
+443,Lucas Camilo Véliz Quesada,Sinaloa,Noroeste,83,m,advance
+444,Cornelio Guerra,Tabasco,Sureste,19,m,comercial
+445,Delia Teresa Becerra,Durango,Noroeste,65,m,premier
+446,Carlos Eduardo Orosco,Nuevo León,Noreste,37,m,advance
+447,Hugo Nicolás Cotto Acevedo,Tabasco,Sureste,33,m,comercial
+448,Rosalia Rosalia Pantoja,Guerrero,Suroeste,66,h,advance
+449,Lic. Gonzalo Barajas,Aguascalientes,Centronorte,18,m,advance
+450,Sr. Cristobal de la Torre,Tamaulipas,Noreste,58,m,advance
+451,Ernesto Escamilla,Jalisco,Occidente,29,h,premier
+452,Sra. Miriam Guerrero,Campeche,Sureste,19,h,comercial
+453,Amelia Carmen Delgado Figueroa,Chihuahua,Noreste,53,h,advance
+454,Lic. Bruno Burgos,Quintana Roo,Sureste,54,h,comercial
+455,Gloria Olivárez Villareal,Aguascalientes,Centronorte,82,m,premier
+456,Srita. Nayeli Collado,Veracruz de Ignacio de la Llave,Oriente,50,h,advance
+457,Guadalupe Juana Estévez Segura,Guerrero,Suroeste,18,h,comercial
+458,Conchita Patricia Orosco,Nayarit,Occidente,51,h,advance
+459,Ing. Zeferino Aranda,Yucatán,Sureste,76,m,comercial
+460,María José Olivera Laboy,Sonora,Noroeste,41,h,premier
+461,Adán Rivera,Durango,Noroeste,51,m,premier
+462,Bianca Rael,Guanajuato,Centronorte,67,m,premier
+463,Sr. Martín Vaca,San Luis Potosí,Centronorte,29,h,premier
+464,Itzel Salazar,Jalisco,Occidente,26,m,premier
+465,Jorge Ontiveros,Aguascalientes,Centronorte,68,h,comercial
+466,Wilfrido Joaquín Cavazos,Guanajuato,Centronorte,42,h,premier
+467,Sr. Emilio Montenegro,Nayarit,Occidente,24,m,advance
+468,Ing. Georgina Salazar,Zacatecas,Centronorte,23,h,comercial
+469,Rosario Norma Hidalgo Ordóñez,Coahuila de Zaragoza,Noreste,44,m,advance
+470,Ángel Téllez,Tabasco,Sureste,58,m,premier
+471,Laura Flores Serna,Tlaxcala,Oriente,85,m,premier
+472,Hilda Velázquez Vela,Nayarit,Occidente,27,m,advance
+473,Esmeralda Pelayo,Baja California Sur,Noroeste,41,m,premier
+474,Eugenia Baca Zaragoza,Aguascalientes,Centronorte,79,m,premier
+475,Natividad Alva Trujillo,Nayarit,Occidente,68,h,premier
+476,Lic. Socorro Collazo,Oaxaca,Suroeste,75,m,comercial
+477,Vanesa Matos Estévez,Nuevo León,Noreste,37,h,comercial
+478,José María Villareal Gamboa,Baja California,Noroeste,24,h,comercial
+479,Marisol Amador Marín,Sinaloa,Noroeste,59,h,comercial
+480,Zoé Blanco Holguín,Tamaulipas,Noreste,19,m,advance
+481,Lic. Estela Barreto,Durango,Noroeste,72,h,premier
+482,Pascual Ramiro Vázquez,San Luis Potosí,Centronorte,40,h,advance
+483,José Lemus,Baja California,Noroeste,53,h,premier
+484,Cynthia Arevalo de la Fuente,Chiapas,Suroeste,23,m,comercial
+485,Gerónimo Hernán Marrero Segura,San Luis Potosí,Centronorte,60,h,comercial
+486,Marcos Luna,Sonora,Noroeste,54,m,advance
+487,José Eduardo Luis Miguel Urías Malave,Baja California Sur,Noroeste,67,h,comercial
+488,Indira Acuña,Durango,Noroeste,22,h,advance
+489,Abelardo Pedroza Cabrera,México,Centrosur,57,h,advance
+490,Noelia Hermelinda Nava,Campeche,Sureste,59,m,advance
+491,Elvia Jiménez,Tamaulipas,Noreste,57,h,premier
+492,Amanda Vanesa Domínguez,Aguascalientes,Centronorte,77,h,premier
+493,Sr. Eduardo Bermúdez,México,Centrosur,81,m,comercial
+494,Débora Clara Barragán,Querétaro,Centronorte,47,m,premier
+495,Adriana Wendolin Burgos,Querétaro,Centronorte,61,m,advance
+496,Srita. Itzel Patiño,Durango,Noroeste,64,h,comercial
+497,Joaquín Jaime,Hidalgo,Centrosur,66,h,comercial
+498,Paulina Alarcón Salinas,Nayarit,Occidente,30,m,premier
+499,Marisol Armas Cavazos,Guerrero,Suroeste,70,m,comercial
+500,Celia Isabel Olvera Roybal,Baja California,Noroeste,41,h,premier
+501,Rosario Roybal,Puebla,Oriente,33,h,premier
+502,Aldo Agustín Meraz Cervántez,Durango,Noroeste,38,h,premier
+503,Dra. Sandra Osorio,Zacatecas,Centronorte,24,h,advance
+504,Nicolás Diego Solano Parra,Guanajuato,Centronorte,76,m,premier
+505,Natividad Silvia Ojeda,Distrito Federal,Centrosur,20,h,comercial
+506,María Cristina Aurora Garza Juárez,Colima,Occidente,53,h,advance
+507,Claudia Carreón Verdugo,Guerrero,Suroeste,29,m,advance
+508,Itzel María Zúñiga Colunga,Tabasco,Sureste,42,m,advance
+509,Flavio Zepeda,Sonora,Noroeste,75,m,advance
+510,Lic. Carla Alvarez,Colima,Occidente,71,m,comercial
+511,Dra. Gabriela Granado,Sonora,Noroeste,35,m,premier
+512,Serafín Martín Adame Solorio,Nayarit,Occidente,27,m,advance
+513,Ing. Patricia Mota,Chiapas,Suroeste,58,m,comercial
+514,Patricia Anel Camarillo,Distrito Federal,Centrosur,18,m,advance
+515,Luis Franco Robledo,Distrito Federal,Centrosur,72,m,premier
+516,Esteban Jáquez,Tamaulipas,Noreste,34,m,comercial
+517,Victoria de la Crúz Mercado,Oaxaca,Suroeste,54,m,advance
+518,Adriana Gutiérrez,Jalisco,Occidente,51,h,advance
+519,Patricio Jonás Ocampo Sotelo,México,Centrosur,65,m,premier
+520,Ángel Ángel Jaimes Ozuna,Puebla,Oriente,21,h,premier
+521,Aldonza Raquel Robledo Barrios,Distrito Federal,Centrosur,55,m,premier
+522,Dr. Claudio Casanova,Veracruz de Ignacio de la Llave,Oriente,50,h,advance
+523,José Luis Vicente Varela Rojo,Nayarit,Occidente,30,m,comercial
+524,Lucas Collazo Gaona,Tlaxcala,Oriente,25,h,advance
+525,Mauro Galván Herrera,Hidalgo,Centrosur,54,m,premier
+526,Fabiola Barbara Bétancourt Manzanares,Yucatán,Sureste,48,h,premier
+527,Sra. Elena Arevalo,Colima,Occidente,27,h,premier
+528,Nelly Mayorga,Chiapas,Suroeste,55,h,comercial
+529,Ofelia Elvia de la O Naranjo,Tamaulipas,Noreste,37,m,advance
+530,Gilberto Madera,Tamaulipas,Noreste,40,m,premier
+531,Lic. Bernardo Beltrán,Oaxaca,Suroeste,57,m,advance
+532,Claudio Pantoja,Baja California,Noroeste,30,h,advance
+533,Sr. Federico Nieto,Tlaxcala,Oriente,55,h,comercial
+534,Ilse Elsa Flores Ávalos,Distrito Federal,Centrosur,70,h,advance
+535,Gonzalo Cristobal Ferrer Solorio,Guerrero,Suroeste,28,h,advance
+536,Marco Antonio Ávila Domínguez,Baja California Sur,Noroeste,62,m,comercial
+537,Adalberto Duarte,Chiapas,Suroeste,20,h,comercial
+538,Flavio Corona,Tabasco,Sureste,37,m,premier
+539,Magdalena Véliz Cepeda,Aguascalientes,Centronorte,39,h,advance
+540,Gonzalo Palomo Martínez,Sonora,Noroeste,42,m,advance
+541,Jacinto Venegas Maestas,Sonora,Noroeste,28,h,advance
+542,José Manuél Bernal,Nuevo León,Noreste,20,h,advance
+543,René Clemente Reséndez,San Luis Potosí,Centronorte,52,m,advance
+544,Ramón Jacobo Solorzano,San Luis Potosí,Centronorte,68,m,comercial
+545,Horacio Tirado,Guerrero,Suroeste,78,h,advance
+546,Camilo Olivo Mata,Chihuahua,Noreste,64,h,advance
+547,Jos Patiño,Tabasco,Sureste,76,m,advance
+548,Homero Navarrete,Baja California,Noroeste,50,m,premier
+549,Jonás Renato Jurado,Jalisco,Occidente,78,m,premier
+550,Rolando Elias Gurule Muro,Quintana Roo,Sureste,38,h,comercial
+551,Rosa Amelia Henríquez,Zacatecas,Centronorte,76,m,premier
+552,Ing. Pamela Nevárez,Chihuahua,Noreste,40,h,advance
+553,Enrique Madrigal,Hidalgo,Centrosur,60,h,premier
+554,Ariadna Rosario Murillo Frías,Sinaloa,Noroeste,69,h,comercial
+555,José Luis Menéndez,Quintana Roo,Sureste,55,m,premier
+556,Sra. Aurora Escamilla,México,Centrosur,32,m,comercial
+557,Abel González,Michoacán de Ocampo,Occidente,28,m,premier
+558,Lic. Darío Urías,Morelos,Centrosur,83,m,premier
+559,Samuel Santiago,Coahuila de Zaragoza,Noreste,20,m,premier
+560,Cynthia Sofía Carrasco,Tlaxcala,Oriente,72,m,comercial
+561,Alejandra Marisol Toro Mata,Tamaulipas,Noreste,58,m,comercial
+562,Ramón Jacinto Benavides Saavedra,Baja California,Noroeste,50,m,comercial
+563,Federico Durán,Hidalgo,Centrosur,71,h,advance
+564,Miguel Luis Miguel Corral,Yucatán,Sureste,32,m,comercial
+565,Josefina Prado,Michoacán de Ocampo,Occidente,51,m,advance
+566,Andrés Robledo,Michoacán de Ocampo,Occidente,45,m,comercial
+567,Dra. Celia Riojas,Baja California,Noroeste,35,m,advance
+568,Sra. Josefina Maestas,Durango,Noroeste,73,m,premier
+569,Gregorio Riojas Valdivia,Tlaxcala,Oriente,44,h,advance
+570,Lic. Pablo Uribe,Tabasco,Sureste,82,m,premier
+571,Martín Escobedo Vélez,Guanajuato,Centronorte,55,m,comercial
+572,Lic. Eva Castillo,Distrito Federal,Centrosur,29,m,premier
+573,Jacinto Zacarías Patiño,Querétaro,Centronorte,49,m,comercial
+574,Yeni Valdés,Sinaloa,Noroeste,33,h,comercial
+575,David Federico Acosta,Veracruz de Ignacio de la Llave,Oriente,39,m,comercial
+576,Marcos Ocasio Verduzco,Morelos,Centrosur,50,h,premier
+577,Gabriela Ilse Valenzuela Montez,Chiapas,Suroeste,52,h,advance
+578,Ing. Alonso Fierro,Chiapas,Suroeste,80,h,advance
+579,Srita. Helena Caldera,Tamaulipas,Noreste,64,h,comercial
+580,Modesto Bernabé Pichardo Posada,Chihuahua,Noreste,43,h,premier
+581,Citlali Cano,Sinaloa,Noroeste,77,h,comercial
+582,Lic. Julio César del Valle,México,Centrosur,32,m,advance
+583,Eugenio Alfredo Velasco,Tamaulipas,Noreste,38,h,comercial
+584,Roberto Marroquín,Nayarit,Occidente,40,h,comercial
+585,Ricardo Cervántez,Baja California,Noroeste,79,m,advance
+586,Blanca Cardenas Arriaga,Zacatecas,Centronorte,57,h,premier
+587,María del Carmen Nájera Nava,Michoacán de Ocampo,Occidente,64,m,advance
+588,Srita. Estela Carrasco,Guanajuato,Centronorte,71,m,premier
+589,Roberto Villegas Reynoso,Colima,Occidente,37,h,premier
+590,Diego José Manuél Saiz,Oaxaca,Suroeste,31,m,premier
+591,Nelly Lorena Sisneros Huerta,San Luis Potosí,Centronorte,58,h,advance
+592,Ing. Pamela Valdivia,Coahuila de Zaragoza,Noreste,55,m,comercial
+593,Elena Peña,Chihuahua,Noreste,81,m,advance
+594,Sra. Alicia Molina,Morelos,Centrosur,59,m,premier
+595,Timoteo Luevano Ruelas,Durango,Noroeste,52,h,comercial
+596,Luis Manuel José Carlos Peña Molina,Puebla,Oriente,27,h,premier
+597,Manuel Soto,México,Centrosur,40,h,premier
+598,Lilia Carmen Rodrígez Muro,Querétaro,Centronorte,44,m,comercial
+599,Fernando Eric Solorzano Bétancourt,Sonora,Noroeste,22,h,premier
+600,Sra. Magdalena Ledesma,Distrito Federal,Centrosur,51,h,comercial
+601,Pedro Barrera Véliz,Baja California,Noroeste,65,m,comercial
+602,Sr. Sergio de la Crúz,Distrito Federal,Centrosur,70,h,premier
+603,Renato Saucedo,Colima,Occidente,44,m,advance
+604,Marcos Leonel León Cintrón,Guanajuato,Centronorte,28,h,advance
+605,Sandra Rangel,Baja California,Noroeste,26,m,premier
+606,Irene Bétancourt,San Luis Potosí,Centronorte,59,h,advance
+607,Diego Verdugo Crespo,Jalisco,Occidente,21,h,comercial
+608,Cristian Emiliano Menchaca,Baja California Sur,Noroeste,38,m,premier
+609,Nancy Porras Zayas,Tlaxcala,Oriente,70,m,advance
+610,Rosario Méndez,Zacatecas,Centronorte,47,m,premier
+611,Ricardo Jos Merino,Veracruz de Ignacio de la Llave,Oriente,31,m,advance
+612,Arturo Roybal,Nayarit,Occidente,42,h,premier
+613,Cristal Mitzy Urbina,Morelos,Centrosur,59,h,comercial
+614,Fabiola Briones,Veracruz de Ignacio de la Llave,Oriente,73,m,comercial
+615,Alberto Renato Garrido Valladares,Chiapas,Suroeste,85,h,premier
+616,Abraham Enrique Alonso,Baja California Sur,Noroeste,80,m,comercial
+617,Linda Escalante Rico,Sonora,Noroeste,68,h,comercial
+618,Ángela Marisela Soria Ruiz,Distrito Federal,Centrosur,57,h,premier
+619,Minerva Rosario Ojeda Cisneros,Tabasco,Sureste,84,h,premier
+620,Jonás Benjamín Roldán,Querétaro,Centronorte,78,h,premier
+621,Timoteo Jorge Luis Fernández Rosado,Hidalgo,Centrosur,61,h,premier
+622,Mauro Lozada Alarcón,Guanajuato,Centronorte,41,m,premier
+623,Ilse Llamas,Veracruz de Ignacio de la Llave,Oriente,20,m,advance
+624,Ing. Sara Miramontes,Quintana Roo,Sureste,50,m,comercial
+625,Lorenzo Cristian Yáñez Corrales,Jalisco,Occidente,45,m,premier
+626,Mariano Rincón Mendoza,Oaxaca,Suroeste,27,h,comercial
+627,Magdalena Leal Pulido,Nuevo León,Noreste,56,h,advance
+628,Reina Ángela Viera,Distrito Federal,Centrosur,74,h,comercial
+629,Carlota Marisol Sosa,Guanajuato,Centronorte,42,m,premier
+630,Dr. Patricio Batista,Chiapas,Suroeste,32,h,comercial
+631,Dr. Porfirio Sarabia,Tamaulipas,Noreste,41,m,premier
+632,Emiliano Gonzalo Arroyo Estévez,Guanajuato,Centronorte,82,m,comercial
+633,Esparta Paz,Oaxaca,Suroeste,76,m,comercial
+634,Leonardo Ricardo Fierro Abrego,Coahuila de Zaragoza,Noreste,28,h,comercial
+635,Amelia Soria,Chihuahua,Noreste,61,m,premier
+636,Francisco Javier Luis Manuel Cruz,Chiapas,Suroeste,31,h,premier
+637,Margarita Baca Adame,Yucatán,Sureste,44,h,advance
+638,Bianca Laureano,Sonora,Noroeste,45,h,advance
+639,Sr. Aldo Mendoza,Yucatán,Sureste,71,h,premier
+640,René Bernabé Frías,Morelos,Centrosur,28,m,advance
+641,Claudio Darío Villagómez,Colima,Occidente,25,h,advance
+642,Dr. Gilberto Barrera,Morelos,Centrosur,33,m,premier
+643,Sandra Olivia Zarate,Michoacán de Ocampo,Occidente,73,m,comercial
+644,Marcela Pérez de León,Distrito Federal,Centrosur,31,h,premier
+645,Ricardo Jorge Luis Otero,Zacatecas,Centronorte,63,m,comercial
+646,Daniel Augusto Mercado Aragón,Tabasco,Sureste,69,m,premier
+647,Alejandro Cardenas Partida,Sonora,Noroeste,58,m,comercial
+648,Abril Rodarte Mendoza,Colima,Occidente,53,h,advance
+649,Rodolfo Miramontes,Distrito Federal,Centrosur,60,h,premier
+650,Isabel Nayeli Saavedra Naranjo,México,Centrosur,65,h,comercial
+651,Augusto Bueno Macías,Sonora,Noroeste,24,h,advance
+652,Timoteo Cristian Acevedo,Tlaxcala,Oriente,18,h,premier
+653,Judith Villareal,Michoacán de Ocampo,Occidente,72,h,comercial
+654,Patricio Armendáriz,Querétaro,Centronorte,49,m,premier
+655,Javier Acosta,Guerrero,Suroeste,33,h,comercial
+656,Agustín Juan Velasco,San Luis Potosí,Centronorte,75,m,advance
+657,Clemente Flavio Abrego,Guanajuato,Centronorte,29,h,premier
+658,Teodoro Germán Lira Arevalo,Colima,Occidente,40,h,advance
+659,Ramón Jos Laureano,Tamaulipas,Noreste,43,m,comercial
+660,Fernando Alberto Saiz,Guanajuato,Centronorte,79,h,advance
+661,Esparta María del Carmen Madera,Yucatán,Sureste,30,m,premier
+662,Óscar Gonzalo Centeno Zúñiga,Sonora,Noroeste,50,h,comercial
+663,Andrea Magdalena Osorio,Chihuahua,Noreste,54,m,comercial
+664,Srita. María del Carmen Montero,Querétaro,Centronorte,64,h,premier
+665,Isaac Uribe Guerra,México,Centrosur,19,m,comercial
+666,Miguel Ángel José Carlos Nieves Rendón,Morelos,Centrosur,25,h,comercial
+667,Alberto José Luis Casárez Serrano,Jalisco,Occidente,60,h,premier
+668,Santiago Humberto Alba Arroyo,Sonora,Noroeste,78,h,premier
+669,Modesto Vargas,Quintana Roo,Sureste,77,h,premier
+670,Silvano Octavio Concepción,Aguascalientes,Centronorte,52,m,advance
+671,Julio Alfonso Reséndez Santana,Tamaulipas,Noreste,53,m,advance
+672,José Emilio Joaquín Hernádez,Zacatecas,Centronorte,75,h,advance
+673,José Emilio Mercado,Querétaro,Centronorte,42,h,advance
+674,Socorro Macías,Colima,Occidente,64,h,advance
+675,Ing. Renato Gastélum,Chihuahua,Noreste,41,m,advance
+676,Federico Orta Barela,Yucatán,Sureste,41,m,comercial
+677,Karina Garay Padrón,Baja California Sur,Noroeste,43,h,comercial
+678,Lic. David Durán,Sinaloa,Noroeste,23,m,comercial
+679,Ing. Jorge Luis Nevárez,Tlaxcala,Oriente,70,m,comercial
+680,Ruby Natividad Estévez Toledo,Chihuahua,Noreste,27,h,comercial
+681,Elvia Yolanda Palomino Miranda,Morelos,Centrosur,30,h,comercial
+682,José Carlos Zacarías Balderas Rodarte,Hidalgo,Centrosur,53,h,premier
+683,Abelardo Alejandro,Tabasco,Sureste,45,h,premier
+684,Diana Ferrer,San Luis Potosí,Centronorte,44,h,advance
+685,Luis Manuel Jonás Salgado Duarte,Guanajuato,Centronorte,75,m,premier
+686,Mateo Cornelio Valverde,Veracruz de Ignacio de la Llave,Oriente,32,h,advance
+687,Esmeralda Alcala,Tlaxcala,Oriente,65,h,premier
+688,Frida Roybal,Chiapas,Suroeste,77,m,comercial
+689,Lic. Elsa González,Tamaulipas,Noreste,48,h,advance
+690,Araceli Luisa Ortiz,Coahuila de Zaragoza,Noreste,24,m,premier
+691,Cristian Francisco Javier Zambrano Jimínez,Sonora,Noroeste,57,h,comercial
+692,Eduardo Aurelio Cisneros,Oaxaca,Suroeste,31,m,advance
+693,Srita. Nelly Saldaña,Guanajuato,Centronorte,25,h,advance
+694,Esperanza Francisca Barrientos,Guanajuato,Centronorte,21,m,premier
+695,Gregorio Caraballo Blanco,México,Centrosur,52,m,premier
+696,Jorge José Luis Delgado Hernandes,Aguascalientes,Centronorte,56,h,advance
+697,Julio Rodrigo Marín Solano,Coahuila de Zaragoza,Noreste,28,h,premier
+698,Dr. Óliver Maldonado,Veracruz de Ignacio de la Llave,Oriente,25,m,advance
+699,Dra. Frida Alba,Puebla,Oriente,62,m,premier
+700,Lic. Ofelia Gallegos,Baja California Sur,Noroeste,20,h,comercial
+701,Modesto Pelayo,México,Centrosur,18,h,advance
+702,Jaqueline Reina Magaña Rangel,Aguascalientes,Centronorte,84,h,comercial
+703,Anabel Garrido,Zacatecas,Centronorte,71,m,advance
+704,Lucía Córdova,Chihuahua,Noreste,67,m,comercial
+705,Jesús Patricio Orosco,Aguascalientes,Centronorte,67,h,comercial
+706,Srita. Ariadna Briseño,Yucatán,Sureste,80,m,premier
+707,Rafaél Maya Caraballo,Oaxaca,Suroeste,58,m,premier
+708,Srita. Lorena Grijalva,Nuevo León,Noreste,55,m,premier
+709,Mateo Acosta Botello,Tamaulipas,Noreste,71,m,comercial
+710,Elvira Aurora Cortés Valencia,Chiapas,Suroeste,29,m,advance
+711,Carlota Aguayo Alejandro,Oaxaca,Suroeste,25,h,premier
+712,Alvaro Darío Alvarez,Tlaxcala,Oriente,43,h,comercial
+713,Octavio Correa Munguía,Michoacán de Ocampo,Occidente,83,m,premier
+714,Zacarías Moya Flórez,Colima,Occidente,35,h,premier
+715,Estela Antonia Burgos,Baja California,Noroeste,35,h,advance
+716,Rosario Violeta Farías Ordóñez,Chihuahua,Noreste,79,h,advance
+717,Cecilia Rosario Pedraza,Tamaulipas,Noreste,82,h,premier
+718,Sra. Karina Bétancourt,Querétaro,Centronorte,82,m,advance
+719,Paulina María Teresa Polanco,Hidalgo,Centrosur,51,h,comercial
+720,Silvano Espinal Sáenz,Sinaloa,Noroeste,82,m,premier
+721,Jacobo Modesto Irizarry,Sinaloa,Noroeste,57,h,premier
+722,Clemente Orozco Carreón,Puebla,Oriente,29,h,comercial
+723,Ernesto Gracia,México,Centrosur,40,m,comercial
+724,José Eduardo de la Rosa Gamez,Chihuahua,Noreste,54,h,premier
+725,Karina Minerva Brito Bonilla,Aguascalientes,Centronorte,79,h,premier
+726,Leonel Guzmán Luna,Aguascalientes,Centronorte,65,h,premier
+727,Lic. Federico Niño,Puebla,Oriente,51,h,comercial
+728,Evelio Camilo Vanegas,Michoacán de Ocampo,Occidente,21,m,comercial
+729,Virginia Adame Velasco,Querétaro,Centronorte,70,h,advance
+730,Silvia María Alva Sevilla,Guerrero,Suroeste,78,h,comercial
+731,Clemente Gaona Botello,Quintana Roo,Sureste,57,m,advance
+732,Iván Escamilla Delgado,Guerrero,Suroeste,68,h,comercial
+733,Lic. José Sanches,Aguascalientes,Centronorte,46,m,premier
+734,Eric Bruno Mendoza Chavarría,Yucatán,Sureste,75,m,comercial
+735,Lic. Bernabé Estrada,Distrito Federal,Centrosur,42,h,premier
+736,Octavio José Emilio Leiva,Coahuila de Zaragoza,Noreste,78,h,comercial
+737,Ofelia Angélica Benavides Lara,Tamaulipas,Noreste,66,h,premier
+738,Evelio Guillermo Arenas Razo,Nuevo León,Noreste,40,m,premier
+739,Elvira Ramírez Tamayo,Hidalgo,Centrosur,30,h,comercial
+740,Miriam Dulce Meraz,Distrito Federal,Centrosur,78,m,advance
+741,Guillermo Darío Orosco de la Rosa,Michoacán de Ocampo,Occidente,23,m,comercial
+742,Ing. Arturo Bravo,Morelos,Centrosur,75,h,comercial
+743,Ing. Lucía Macías,Morelos,Centrosur,72,h,comercial
+744,Mauro Pedro Gracia,Veracruz de Ignacio de la Llave,Oriente,32,h,comercial
+745,Linda Micaela Rivera,Michoacán de Ocampo,Occidente,69,m,premier
+746,Patricio Fajardo,México,Centrosur,55,h,advance
+747,Emilio Arce,Baja California,Noroeste,67,h,premier
+748,Asunción Linares,Aguascalientes,Centronorte,64,m,comercial
+749,Daniel Felipe Velázquez,Quintana Roo,Sureste,52,m,comercial
+750,Ing. Sofía Montero,Sinaloa,Noroeste,63,m,comercial
+751,Raquel Bermúdez,Durango,Noroeste,71,h,comercial
+752,Lilia Vela,Durango,Noroeste,62,h,advance
+753,Rolando Viera,Guerrero,Suroeste,80,h,advance
+754,Sra. Esmeralda Alarcón,Nuevo León,Noreste,41,h,premier
+755,María Teresa Ulibarri Marroquín,Sonora,Noroeste,74,m,advance
+756,Leticia Ordóñez Ochoa,Tamaulipas,Noreste,35,h,premier
+757,Srita. Francisca Melgar,Durango,Noroeste,67,h,premier
+758,Gabriel Balderas,Guerrero,Suroeste,69,m,advance
+759,Jerónimo Israel Centeno Ramírez,Nuevo León,Noreste,19,m,advance
+760,Cristal Miriam Corrales,México,Centrosur,66,h,advance
+761,Lic. Josefina Armenta,Quintana Roo,Sureste,75,m,comercial
+762,Samuel Tijerina Sierra,Campeche,Sureste,34,m,comercial
+763,Mauricio Porfirio Pérez,Colima,Occidente,82,m,comercial
+764,Sra. Susana Negrón,Colima,Occidente,65,m,premier
+765,Zoé Díaz,Michoacán de Ocampo,Occidente,65,h,advance
+766,Rebeca Piña Barraza,Chiapas,Suroeste,27,m,comercial
+767,Srita. Sara Garay,Hidalgo,Centrosur,78,m,comercial
+768,Sr. Horacio Urbina,Veracruz de Ignacio de la Llave,Oriente,59,h,premier
+769,Sr. Wilfrido Quiñones,Aguascalientes,Centronorte,33,h,comercial
+770,Sra. Graciela Sepúlveda,Zacatecas,Centronorte,76,h,comercial
+771,Adela de la Rosa Padrón,Aguascalientes,Centronorte,83,m,premier
+772,Mateo Jacobo Cervantes,México,Centrosur,51,h,premier
+773,Agustín Domínguez,Sonora,Noroeste,27,h,comercial
+774,Sra. Sara Acuña,Baja California,Noroeste,46,h,comercial
+775,Yeni Georgina Badillo González,Oaxaca,Suroeste,76,h,advance
+776,Ing. Silvano Corrales,Tabasco,Sureste,38,h,premier
+777,Abel Bustamante,Chihuahua,Noreste,73,m,comercial
+778,Dr. Amador Pérez,Nuevo León,Noreste,43,h,advance
+779,Beatriz Jiménez Aguayo,Morelos,Centrosur,24,m,comercial
+780,Adán Jaramillo,Colima,Occidente,74,m,advance
+781,Octavio Merino Chávez,Puebla,Oriente,57,h,comercial
+782,Jonás Abel Crespo,Nayarit,Occidente,76,h,premier
+783,Paola Josefina Partida,Sinaloa,Noroeste,74,m,comercial
+784,Lorena Arcelia Flórez,Jalisco,Occidente,68,h,premier
+785,Roberto Cervántez Orozco,Guanajuato,Centronorte,39,m,comercial
+786,Sra. Ana María Briones,Puebla,Oriente,26,h,advance
+787,Lic. Horacio Espinosa,Veracruz de Ignacio de la Llave,Oriente,79,h,advance
+788,Trinidad Estela Salcido,Aguascalientes,Centronorte,68,h,premier
+789,Leonardo Alfonso Meza Báez,San Luis Potosí,Centronorte,56,h,comercial
+790,Diego Alba,Coahuila de Zaragoza,Noreste,23,m,premier
+791,Leonor Francisca Coronado Leiva,Distrito Federal,Centrosur,61,m,premier
+792,Abel Arce,Distrito Federal,Centrosur,84,h,advance
+793,Rodolfo Andrés Cervántez Segovia,Nayarit,Occidente,57,h,premier
+794,Asunción Castellanos Santillán,Chiapas,Suroeste,66,m,comercial
+795,Aurelio Pineda,Distrito Federal,Centrosur,59,h,premier
+796,Cristal Berríos Henríquez,Hidalgo,Centrosur,34,h,premier
+797,Marcela Quezada Riojas,Baja California,Noroeste,33,m,advance
+798,Lic. Silvano Sotelo,Baja California,Noroeste,59,m,premier
+799,Ing. Olga Ochoa,Querétaro,Centronorte,63,h,comercial
+800,Paulina Balderas,Durango,Noroeste,47,h,advance
+801,Pascual Cervántez,Jalisco,Occidente,39,h,comercial
+802,Jaqueline Mónica Serrato Esquivel,Zacatecas,Centronorte,58,m,advance
+803,Alejandra Julia Zamora,Sinaloa,Noroeste,42,h,premier
+804,Gonzalo Arias Heredia,Baja California Sur,Noroeste,45,h,comercial
+805,José Luis Garrido Garay,Quintana Roo,Sureste,35,m,comercial
+806,Aurora Enríquez,Puebla,Oriente,24,h,advance
+807,Rosalia Yuridia Granados,Veracruz de Ignacio de la Llave,Oriente,23,h,premier
+808,Darío Rafaél Orozco,Querétaro,Centronorte,60,h,premier
+809,Paola Anel Jiménez Hernández,Querétaro,Centronorte,47,m,comercial
+810,Gerónimo Cornelio Morales Romero,Sonora,Noroeste,72,h,advance
+811,Jacinto Dávila Villareal,Sinaloa,Noroeste,32,h,comercial
+812,Ing. Julio Laureano,Distrito Federal,Centrosur,82,m,advance
+813,Claudio Partida Serna,Tabasco,Sureste,31,h,comercial
+814,Jacinto Gaitán Olivera,Nuevo León,Noreste,33,h,comercial
+815,Antonia Yuridia Romo Chavarría,Jalisco,Occidente,25,h,comercial
+816,Cristobal Miguel Guerrero,Nuevo León,Noreste,31,m,premier
+817,Gilberto Jorge Luis Bétancourt,Campeche,Sureste,40,h,advance
+818,Jacinto Ramiro Canales Rivero,Colima,Occidente,34,h,advance
+819,Ariadna Narváez Riojas,Chihuahua,Noreste,81,h,comercial
+820,Frida Arguello,Sonora,Noroeste,18,h,advance
+821,Mónica Diana Bonilla,México,Centrosur,81,h,comercial
+822,Ramiro Elias Aguilar Hernádez,Tlaxcala,Oriente,64,m,advance
+823,Arcelia Guillermina Mora,Chihuahua,Noreste,80,m,comercial
+824,Nelly Esperanza Chavarría,Chihuahua,Noreste,75,m,premier
+825,Dra. Dalia Concepción,Oaxaca,Suroeste,41,h,premier
+826,Sra. Olivia de la Rosa,Nayarit,Occidente,50,h,premier
+827,Ing. Ángel Flórez,Nuevo León,Noreste,43,m,comercial
+828,Helena María del Carmen Cornejo,Sonora,Noroeste,71,m,advance
+829,Víctor Melgar,Yucatán,Sureste,21,h,advance
+830,Ing. Citlali Leal,Morelos,Centrosur,46,m,comercial
+831,Eduardo Saavedra,Tamaulipas,Noreste,56,m,comercial
+832,Graciela Ramón Monroy,Colima,Occidente,43,h,advance
+833,Hermelinda Frida Mondragón Roque,Sonora,Noroeste,69,m,advance
+834,Alberto Iván Verdugo,Oaxaca,Suroeste,64,m,premier
+835,Sr. Ernesto Pedroza,Nuevo León,Noreste,78,m,premier
+836,Marco Antonio Pablo Tirado Jimínez,Nayarit,Occidente,59,h,advance
+837,René René Zamora Valdés,Colima,Occidente,35,h,comercial
+838,Dulce María Pichardo Tejada,Puebla,Oriente,73,m,advance
+839,Magdalena Preciado Toledo,Tlaxcala,Oriente,40,h,premier
+840,Reynaldo Martín Canales,Puebla,Oriente,79,h,premier
+841,Gabriela Virginia Ballesteros,Morelos,Centrosur,64,m,premier
+842,Mitzy Arcelia Bustamante Laboy,Jalisco,Occidente,56,h,advance
+843,Isabela Corral,Colima,Occidente,84,h,comercial
+844,Citlali Dolores Heredia,Tlaxcala,Oriente,67,h,advance
+845,Catalina Apodaca Rentería,Baja California,Noroeste,43,h,premier
+846,Mayte Urrutia,Tabasco,Sureste,30,m,premier
+847,Lilia Catalina Flórez,Colima,Occidente,66,m,premier
+848,Lorena Núñez Vázquez,Distrito Federal,Centrosur,51,m,comercial
+849,Sra. Bianca Navarrete,Sinaloa,Noroeste,61,m,comercial
+850,Fernando Joaquín Menéndez Alarcón,Oaxaca,Suroeste,50,h,advance
+851,Susana Villarreal,Tamaulipas,Noreste,47,m,premier
+852,Abel Pablo Cazares,Chihuahua,Noreste,73,m,comercial
+853,Fernando Pablo Fuentes,Tlaxcala,Oriente,60,h,comercial
+854,Yolanda Robledo,Oaxaca,Suroeste,53,h,premier
+855,Juana Godoy,Sonora,Noroeste,40,h,comercial
+856,Benito Monroy,Baja California Sur,Noroeste,70,m,premier
+857,Alfonso Nieves Suárez,Morelos,Centrosur,28,m,advance
+858,Mariana Antonia Alonzo,Sinaloa,Noroeste,18,h,premier
+859,Adán Lugo Luevano,Guanajuato,Centronorte,60,h,premier
+860,Asunción Adela Iglesias,Guerrero,Suroeste,34,h,advance
+861,Ing. Leonor Salazar,Zacatecas,Centronorte,75,h,advance
+862,Nadia Elsa Menéndez,Durango,Noroeste,55,h,premier
+863,Francisca Ruby Muñoz,Campeche,Sureste,83,m,premier
+864,Horacio Sepúlveda Montoya,Hidalgo,Centrosur,35,m,comercial
+865,Uriel José María Rodríguez Salgado,México,Centrosur,25,m,advance
+866,Aldonza Pérez,México,Centrosur,59,h,premier
+867,Nadia Orta Cotto,México,Centrosur,56,h,comercial
+868,Silvia Zoé Castro Guerra,Michoacán de Ocampo,Occidente,73,m,premier
+869,Virginia Mora,Tabasco,Sureste,53,m,advance
+870,Dulce María del Carmen Gurule,Nayarit,Occidente,81,h,premier
+871,José Luis Eduardo Ledesma Arreola,Distrito Federal,Centrosur,68,h,premier
+872,Bruno Raúl Fajardo Arenas,Yucatán,Sureste,81,h,advance
+873,Alonso Cristian Uribe,Morelos,Centrosur,65,h,advance
+874,Rafaél Benito Marroquín Valentín,Nuevo León,Noreste,36,m,advance
+875,Lic. Nayeli Rael,Colima,Occidente,32,m,advance
+876,Alfredo Miranda,Distrito Federal,Centrosur,18,h,comercial
+877,Anabel Yolanda Roque Monroy,Coahuila de Zaragoza,Noreste,51,m,premier
+878,Mauro Juan Heredia,Veracruz de Ignacio de la Llave,Oriente,41,m,premier
+879,Paulina Abril Puga Almanza,Zacatecas,Centronorte,76,m,comercial
+880,Alejandro Casares Canales,Tamaulipas,Noreste,80,m,comercial
+881,Ing. Amador Ulloa,Sinaloa,Noroeste,30,m,comercial
+882,Benito Gollum,Coahuila de Zaragoza,Noreste,58,m,premier
+883,Mónica Josefina Páez Bustos,Chiapas,Suroeste,38,h,comercial
+884,Carlota Marcela Piña,Nayarit,Occidente,62,h,premier
+885,Octavio José Carlos Olmos,Tamaulipas,Noreste,32,m,comercial
+886,Jacinto Jaime Pineda Portillo,Puebla,Oriente,48,h,premier
+887,Ing. Alonso Tijerina,Querétaro,Centronorte,60,m,comercial
+888,Luisa Adriana González Ríos,Zacatecas,Centronorte,58,m,advance
+889,Dr. Jerónimo Porras,Colima,Occidente,28,m,premier
+890,Cristobal Sergio Fonseca Armendáriz,Michoacán de Ocampo,Occidente,53,h,advance
+891,Yeni Gloria Longoria,Oaxaca,Suroeste,24,h,advance
+892,Daniel Guardado Santiago,Colima,Occidente,82,h,premier
+893,Leonel Evelio Barragán,Nayarit,Occidente,80,h,advance
+894,Lic. Diego Tijerina,Sonora,Noroeste,26,h,premier
+895,Amelia Miriam Galindo,Durango,Noroeste,18,m,advance
+896,Dr. Jos Portillo,Durango,Noroeste,69,m,advance
+897,Lic. Alejandro Tejada,Sinaloa,Noroeste,70,h,advance
+898,Arcelia Carvajal,Veracruz de Ignacio de la Llave,Oriente,31,h,premier
+899,Alberto Osorio de León,Querétaro,Centronorte,28,h,comercial
+900,Elena Aparicio,Nuevo León,Noreste,65,h,advance
+901,Julio Santana,Coahuila de Zaragoza,Noreste,72,m,comercial
+902,Andrea Mayte Angulo,México,Centrosur,38,m,comercial
+903,Barbara Ulibarri,Nayarit,Occidente,50,m,comercial
+904,Iván Diego Vaca López,Veracruz de Ignacio de la Llave,Oriente,43,m,advance
+905,Enrique Arturo Peña,Guerrero,Suroeste,29,h,advance
+906,Wilfrido Gabriel Barrera Palacios,Tlaxcala,Oriente,38,m,premier
+907,Francisco Javier Chávez Pabón,Jalisco,Occidente,41,m,comercial
+908,Noelia Tania Reséndez Gollum,Nuevo León,Noreste,32,m,advance
+909,Eloisa Asunción Mejía,San Luis Potosí,Centronorte,27,h,advance
+910,Alicia Díaz Sandoval,Sinaloa,Noroeste,38,m,premier
+911,Teodoro Robles,Yucatán,Sureste,52,h,premier
+912,Gerónimo Candelaria Maestas,Querétaro,Centronorte,50,h,comercial
+913,Jacobo Arce Quintana,Durango,Noroeste,53,h,premier
+914,Anabel Eugenia Zepeda,Zacatecas,Centronorte,23,m,premier
+915,Luis Alberto Zamudio,Hidalgo,Centrosur,56,h,advance
+916,Horacio Antonio Candelaria,Nayarit,Occidente,80,m,premier
+917,Virginia Ruby Cabrera,Guerrero,Suroeste,37,h,premier
+918,Abraham Duarte Gurule,Campeche,Sureste,72,m,premier
+919,Abel Marrero,Colima,Occidente,41,m,advance
+920,Abraham Francisco Javier Arreola,Baja California Sur,Noroeste,78,m,premier
+921,Camilo Guerra Verduzco,Morelos,Centrosur,66,m,comercial
+922,Srita. Paulina Alejandro,Nayarit,Occidente,63,m,premier
+923,Marcos Guillermo Baca Delgadillo,Sonora,Noroeste,79,m,comercial
+924,Sr. Gonzalo Barreto,Distrito Federal,Centrosur,44,m,comercial
+925,Sr. René Hidalgo,Colima,Occidente,83,m,premier
+926,Linda Salazar Carbajal,Yucatán,Sureste,42,h,comercial
+927,Vanesa Saucedo,Guerrero,Suroeste,57,h,advance
+928,Francisco Benavides,México,Centrosur,61,h,comercial
+929,Ariadna Téllez,México,Centrosur,76,m,advance
+930,José Luis José Emilio Sáenz,Coahuila de Zaragoza,Noreste,65,m,comercial
+931,Vicente Rufino Orozco,Oaxaca,Suroeste,59,m,premier
+932,Octavio Rael,Chihuahua,Noreste,76,m,premier
+933,Fernando Arturo Valles Véliz,Sonora,Noroeste,81,h,premier
+934,Nadia Ávalos Alvarado,Durango,Noroeste,70,m,premier
+935,Diego Ulibarri,Nayarit,Occidente,63,h,advance
+936,Lic. Mitzy Enríquez,Tlaxcala,Oriente,19,h,premier
+937,Violeta Liliana García Rodrígez,Jalisco,Occidente,40,m,premier
+938,Rosalia Saiz,Distrito Federal,Centrosur,72,h,premier
+939,María Teresa Orozco Miramontes,Colima,Occidente,76,m,comercial
+940,Esparta Hilda Santana,Zacatecas,Centronorte,21,m,premier
+941,Aurora Yolanda Aguayo,Guanajuato,Centronorte,75,h,advance
+942,Amalia Hilda Navarro,Aguascalientes,Centronorte,23,m,premier
+943,Gerónimo Olivares,México,Centrosur,32,h,premier
+944,Rosa Elena Jaramillo Cantú,Querétaro,Centronorte,61,m,advance
+945,Vanesa Gracia Centeno,Guerrero,Suroeste,24,h,premier
+946,Dr. Cornelio Aparicio,Chiapas,Suroeste,77,m,advance
+947,Dr. Jacobo Centeno,Guanajuato,Centronorte,80,h,premier
+948,Liliana Dávila,Querétaro,Centronorte,38,m,advance
+949,Norma Sánchez,Colima,Occidente,60,h,advance
+950,Abigail Yuridia Chapa,México,Centrosur,47,m,comercial
+951,Ing. Rufino Guevara,Sonora,Noroeste,39,m,premier
+952,Serafín Ramírez Alcántar,Zacatecas,Centronorte,47,m,comercial
+953,Francisca Vigil,Querétaro,Centronorte,39,h,advance
+954,Samuel Vélez Mercado,Tlaxcala,Oriente,82,m,advance
+955,Verónica Lebrón,Puebla,Oriente,81,h,advance
+956,Magdalena Ríos,Baja California Sur,Noroeste,42,m,advance
+957,Natalia Itzel Salas Quiñónez,Nayarit,Occidente,41,m,advance
+958,Magdalena Castillo Castro,Guerrero,Suroeste,59,m,comercial
+959,Jonás Gustavo Treviño,Durango,Noroeste,20,m,advance
+960,Alonso Naranjo,México,Centrosur,61,h,comercial
+961,Hilda Quesada Contreras,Morelos,Centrosur,51,m,advance
+962,Amanda María Eugenia Oquendo Cintrón,Tlaxcala,Oriente,68,m,premier
+963,Eduardo Galindo Leiva,Querétaro,Centronorte,52,m,premier
+964,Roberto Luis Galindo,Coahuila de Zaragoza,Noreste,84,h,premier
+965,Sofía Virginia Tovar Herrera,Durango,Noroeste,40,h,premier
+966,Dr. Lucas Negrete,Yucatán,Sureste,32,h,premier
+967,Nayeli de la Garza Rentería,Veracruz de Ignacio de la Llave,Oriente,84,h,advance
+968,María Luisa Carolina Ulibarri,Nuevo León,Noreste,38,h,advance
+969,Dr. Guillermo Dueñas,Querétaro,Centronorte,59,h,comercial
+970,Miriam Rosario Velázquez Guerrero,Baja California Sur,Noroeste,85,h,advance
+971,Arturo Horacio Ornelas de León,Quintana Roo,Sureste,55,m,comercial
+972,Abelardo Marcos Centeno Ceballos,Jalisco,Occidente,64,m,premier
+973,César Germán Laureano,Querétaro,Centronorte,70,m,comercial
+974,Irene Marcela Chavarría,San Luis Potosí,Centronorte,39,h,advance
+975,Patricia Loera Partida,Nayarit,Occidente,57,m,premier
+976,Ing. Timoteo Terrazas,Aguascalientes,Centronorte,65,h,premier
+977,Ricardo Chavarría,Tamaulipas,Noreste,32,m,comercial
+978,Ofelia Reyna,Quintana Roo,Sureste,53,m,comercial
+979,Nicolás Bernabé Rentería,Morelos,Centrosur,72,m,advance
+980,Soledad Mitzy Solorzano Salas,Distrito Federal,Centrosur,25,h,comercial
+981,Rosa Cristal Rosado Fernández,Nuevo León,Noreste,71,h,premier
+982,Fabiola Roldán Longoria,Sonora,Noroeste,85,h,comercial
+983,Rosa Alma Barajas Mercado,Colima,Occidente,83,h,comercial
+984,Dra. Francisca Muñiz,Sinaloa,Noroeste,42,h,comercial
+985,Graciela Urrutia Bravo,San Luis Potosí,Centronorte,71,h,advance
+986,Dr. Adalberto Correa,Tabasco,Sureste,59,m,comercial
+987,Manuel Marcos Rosario,Distrito Federal,Centrosur,30,m,advance
+988,Lic. María Cristina Godínez,Chiapas,Suroeste,23,h,comercial
+989,Hugo Mateo Ponce,Colima,Occidente,60,m,advance
+990,Elena Ozuna Pelayo,Jalisco,Occidente,40,m,premier
+991,Miriam Delgadillo Posada,Veracruz de Ignacio de la Llave,Oriente,73,h,advance
+992,Dr. Jorge Viera,Chihuahua,Noreste,54,h,comercial
+993,Ing. Lucas Rocha,Sinaloa,Noroeste,80,m,advance
+994,Irma Emilia García Ramos,Nuevo León,Noreste,52,m,premier
+995,Mariano Gregorio Cano Salas,Nayarit,Occidente,66,h,advance
+996,Mariana Delia Zavala,Chihuahua,Noreste,20,h,advance
+997,Marisela Ruby Ramón Rodrígez,Guerrero,Suroeste,56,m,premier
+998,Gilberto Omar Arriaga Leal,Hidalgo,Centrosur,41,m,premier
+999,Lilia Cazares,Nuevo León,Noreste,41,h,comercial
+1000,Dr. Cristian Rangel,Puebla,Oriente,28,m,premier
+1,Andrea Miriam Roque Orosco,Quintana Roo,Sureste,32,h,comercial
+2,Sofía Sanches,Guerrero,Suroeste,49,h,comercial
+3,Aurelio Gregorio Ponce,Distrito Federal,Centrosur,78,h,comercial
+4,Alejandro Zavala Orosco,San Luis Potosí,Centronorte,61,h,premier
+5,Clara Dulce Márquez,Durango,Noroeste,47,m,comercial
+6,Ing. Sonia Nazario,Guerrero,Suroeste,23,m,premier
+7,Blanca Sessa Tafoya Ceballos,México,Centrosur,80,m,comercial
+8,Genaro Arturo Samaniego,Yucatán,Sureste,30,h,advance
+9,Leonor Laureano Vallejo,Guanajuato,Centronorte,47,m,advance
+10,Jaqueline Pamela Escamilla Guillen,Morelos,Centrosur,59,h,premier
+11,Violeta Alta  Gracia Fuentes Cardenas,Yucatán,Sureste,52,h,comercial
+12,Javier Morales,Tabasco,Sureste,41,h,comercial
+13,Sra. Esperanza Escamilla,Chiapas,Suroeste,67,m,advance
+14,Dr. Óliver Moya,Guanajuato,Centronorte,60,h,premier
+15,Estela Morales Blanco,Querétaro,Centronorte,34,m,advance
+16,Aldonza Verdugo Baeza,Baja California,Noroeste,49,m,advance
+17,Sr. Timoteo Abrego,Jalisco,Occidente,27,m,premier
+18,Alvaro Holguín,Guerrero,Suroeste,51,h,premier
+19,Ing. Manuel Terrazas,Michoacán de Ocampo,Occidente,31,m,premier
+20,Juan Reynaldo Hernandes Lira,Nuevo León,Noreste,47,m,advance
+21,Federico Vigil Santacruz,Sonora,Noroeste,28,h,premier
+22,Liliana Amalia Navarro,Durango,Noroeste,52,h,advance
+23,Susana Arredondo Contreras,Chiapas,Suroeste,82,h,comercial
+24,Octavio Leonel Urrutia Orta,Tabasco,Sureste,31,m,advance
+25,Arcelia Peres,Guanajuato,Centronorte,70,m,comercial
+26,Irene Ramón Ramírez,Tabasco,Sureste,70,m,comercial
+27,Sra. Karina Fernández,Querétaro,Centronorte,44,h,comercial
+28,Emilio Mauro Saavedra Rangel,Oaxaca,Suroeste,70,m,advance
+29,Dra. Mercedes Lozada,Veracruz de Ignacio de la Llave,Oriente,63,h,advance
+30,Anel Raquel Brito,Chiapas,Suroeste,44,h,premier
+31,Ricardo Abelardo Villanueva,Aguascalientes,Centronorte,54,m,comercial
+32,Ing. Martín Viera,Aguascalientes,Centronorte,24,h,advance
+33,Elias Rolando Ortiz,México,Centrosur,40,h,advance
+34,Nelly Nájera Mota,Aguascalientes,Centronorte,84,h,advance
+35,Teresa Norma Feliciano,Baja California Sur,Noroeste,54,h,premier
+36,Lic. Guillermo Cuellar,Guanajuato,Centronorte,66,h,premier
+37,Ing. Georgina Morales,Yucatán,Sureste,62,h,comercial
+38,Karla Mercedes Lucio Henríquez,Campeche,Sureste,51,h,comercial
+39,Nayeli Noelia Yáñez Elizondo,Colima,Occidente,29,h,comercial
+40,Dr. Julio Ocampo,Baja California Sur,Noroeste,83,m,premier
+41,Sra. Isabela Miramontes,Tlaxcala,Oriente,34,m,comercial
+42,Lilia Antonia Bustamante Centeno,Aguascalientes,Centronorte,62,m,premier
+43,Srita. Asunción Orozco,Tamaulipas,Noreste,62,m,premier
+44,Cornelio Gaitán Nevárez,Campeche,Sureste,27,h,comercial
+45,Cristian Casares,Distrito Federal,Centrosur,36,m,comercial
+46,Dr. Aurelio Terrazas,Puebla,Oriente,70,m,advance
+47,Ing. Nancy Salcido,Veracruz de Ignacio de la Llave,Oriente,71,m,advance
+48,Santiago Pablo de Anda Quintero,Baja California Sur,Noroeste,68,m,premier
+49,Jesús Francisco Javier Contreras,Aguascalientes,Centronorte,56,m,comercial
+50,Dr. Emilio Armas,Durango,Noroeste,46,h,advance
+51,Lucas Colunga Segura,Tamaulipas,Noreste,64,h,comercial
+52,Francisco Javier Carrero,México,Centrosur,21,h,comercial
+53,Joaquín José Manuél Portillo,Sinaloa,Noroeste,30,m,comercial
+54,Elvira Tafoya,Campeche,Sureste,20,m,premier
+55,Gabino José Manuél Concepción Corona,Michoacán de Ocampo,Occidente,29,h,comercial
+56,Vanesa Susana Curiel,San Luis Potosí,Centronorte,70,h,advance
+57,María Eugenia Dulce Carranza,México,Centrosur,77,m,premier
+58,Sonia Guerrero Tamayo,Sinaloa,Noroeste,55,m,comercial
+59,Gabriel Rolón,Chihuahua,Noreste,73,h,advance
+60,Estela Villanueva Márquez,Sonora,Noroeste,32,m,premier
+61,Esparta Mitzy Limón Granados,Jalisco,Occidente,58,h,comercial
+62,Sara Navarro,Veracruz de Ignacio de la Llave,Oriente,48,m,comercial
+63,Estefanía Luisa Tórrez,Yucatán,Sureste,40,h,comercial
+64,Luis Miguel Ángel de León,Chiapas,Suroeste,74,m,premier
+65,Rodrigo Modesto Rodríquez,Tamaulipas,Noreste,21,m,premier
+66,Lic. Lucía Chacón,Nayarit,Occidente,82,h,premier
+67,Ángel Julio Mojica Lira,Aguascalientes,Centronorte,36,m,advance
+68,Soledad Trejo,Zacatecas,Centronorte,62,m,comercial
+69,Isabel Marcela Otero,Veracruz de Ignacio de la Llave,Oriente,27,m,comercial
+70,Jaime Sergio Colunga,Campeche,Sureste,54,h,advance
+71,Conchita Corrales Pedroza,Querétaro,Centronorte,43,m,comercial
+72,Caridad Estela Quezada Téllez,San Luis Potosí,Centronorte,50,m,comercial
+73,Zacarías Ybarra,Baja California Sur,Noroeste,36,h,premier
+74,Celia Quiroz Perea,Guanajuato,Centronorte,30,m,comercial
+75,Esteban Villalpando Salazar,Morelos,Centrosur,33,h,premier
+76,Lucas Villalobos,Quintana Roo,Sureste,29,h,advance
+77,Noemí Caridad Griego,Chiapas,Suroeste,81,h,comercial
+78,Ana Luisa Amelia Corral,Nuevo León,Noreste,52,h,comercial
+79,Eduardo Samaniego Urrutia,Tabasco,Sureste,83,h,advance
+80,Lic. Hilda Saucedo,Yucatán,Sureste,23,h,comercial
+81,Nancy Murillo,Colima,Occidente,32,h,advance
+82,Pascual Adalberto Maldonado Puga,Baja California,Noroeste,59,m,premier
+83,Timoteo Horacio Carrión,Nuevo León,Noreste,33,m,premier
+84,Patricia Esmeralda Esparza Guerrero,Coahuila de Zaragoza,Noreste,51,h,comercial
+85,Ing. María Luisa Salas,Guanajuato,Centronorte,51,h,advance
+86,Mario Guillermo Cortés,Veracruz de Ignacio de la Llave,Oriente,82,h,advance
+87,Santiago Joaquín Soria de la Fuente,Nayarit,Occidente,57,h,advance
+88,Adalberto Piña Verdugo,Puebla,Oriente,72,h,comercial
+89,Isaac Flavio Gaona,Aguascalientes,Centronorte,47,h,comercial
+90,Isabel Echeverría,Jalisco,Occidente,69,h,advance
+91,Rafaél Renato Olivera,Querétaro,Centronorte,52,h,advance
+92,Diana Casas Ceballos,Baja California,Noroeste,44,h,comercial
+93,Sra. Salma Grijalva,Aguascalientes,Centronorte,63,h,advance
+94,Araceli Rosa Trejo Olivo,Oaxaca,Suroeste,60,m,premier
+95,Mayte Solís Rojas,Yucatán,Sureste,29,h,advance
+96,Rubén Mondragón Caballero,México,Centrosur,54,m,advance
+97,Eva Georgina Pacheco,Jalisco,Occidente,55,h,comercial
+98,Ángel Arroyo Espino,Nuevo León,Noreste,74,m,premier
+99,Estela Longoria Arias,Tlaxcala,Oriente,50,m,advance
+100,Susana Magaña del Río,Yucatán,Sureste,75,h,premier
+101,Sandra Orozco Almanza,Puebla,Oriente,41,h,comercial
+102,Eduardo Ramiro Garay,Tamaulipas,Noreste,56,h,comercial
+103,Pamela Robledo Amador,Sonora,Noroeste,58,h,premier
+104,Alejandro Delgadillo Saldaña,Yucatán,Sureste,68,m,comercial
+105,Leonel Lucas de la Fuente del Valle,Yucatán,Sureste,42,m,premier
+106,Lic. Nelly Razo,Baja California,Noroeste,33,m,comercial
+107,Raúl Tamayo,Baja California,Noroeste,62,m,comercial
+108,Irma Lucero,Quintana Roo,Sureste,31,h,premier
+109,Lorena Lomeli,Guanajuato,Centronorte,78,m,advance
+110,Germán Óliver Robledo,Aguascalientes,Centronorte,66,m,premier
+111,Anel Indira Baeza,Guanajuato,Centronorte,64,m,advance
+112,José Emilio Daniel Ávalos,Tlaxcala,Oriente,79,h,premier
+113,Wilfrido Jesús Lovato Becerra,Chihuahua,Noreste,81,m,comercial
+114,Gerardo David Enríquez,Nayarit,Occidente,34,h,advance
+115,María Teresa Ana Pérez Arenas,Aguascalientes,Centronorte,66,h,premier
+116,Amelia Elisa Castellanos Borrego,Puebla,Oriente,27,m,premier
+117,Pascual Montez,Chiapas,Suroeste,19,h,comercial
+118,Jorge Evelio Peña,Michoacán de Ocampo,Occidente,18,m,advance
+119,Ignacio Ricardo Anaya Mota,Michoacán de Ocampo,Occidente,26,m,advance
+120,Socorro Montemayor Vargas,Nuevo León,Noreste,19,h,premier
+121,Hernán Daniel Cano Dávila,Aguascalientes,Centronorte,41,h,comercial
+122,Enrique Salcido Gonzales,Nuevo León,Noreste,75,h,comercial
+123,Zoé Olivia Aguilar,Nuevo León,Noreste,78,m,premier
+124,Noemí Varela,Chihuahua,Noreste,20,h,advance
+125,Guillermo Jorge Luis Niño Núñez,Guerrero,Suroeste,70,m,advance
+126,Andrea Quezada García,Puebla,Oriente,77,m,premier
+127,Guillermo Laboy Candelaria,Michoacán de Ocampo,Occidente,40,m,premier
+128,Sr. Agustín Angulo,Hidalgo,Centrosur,48,h,comercial
+129,Emilio Darío Véliz,Hidalgo,Centrosur,56,h,premier
+130,Luisa Montalvo Ruelas,Chiapas,Suroeste,27,m,premier
+131,Julio Cruz,Zacatecas,Centronorte,43,m,premier
+132,Trinidad Marisol Herrera,Nayarit,Occidente,32,h,advance
+133,Dra. Ana Sisneros,México,Centrosur,33,m,advance
+134,Víctor Quezada,Campeche,Sureste,58,m,premier
+135,René Eloy Moreno Lovato,Oaxaca,Suroeste,72,h,comercial
+136,Luis Guerrero,Durango,Noroeste,29,h,premier
+137,Elvira Verdugo Villa,Oaxaca,Suroeste,72,h,comercial
+138,Abel Quiñones Valdés,Campeche,Sureste,73,m,premier
+139,Srita. Dulce María González,Durango,Noroeste,39,h,premier
+140,Sra. Leticia Collado,Tamaulipas,Noreste,66,m,premier
+141,Cristobal Augusto Aragón,Sonora,Noroeste,22,h,comercial
+142,Zeferino Hidalgo,Yucatán,Sureste,29,m,comercial
+143,Rebeca Marisol Díaz Arenas,Oaxaca,Suroeste,63,m,comercial
+144,Rufino Genaro Lira Narváez,Distrito Federal,Centrosur,69,h,premier
+145,Ramón Tomás Terrazas Serrato,Yucatán,Sureste,71,h,premier
+146,Dr. Augusto Limón,Veracruz de Ignacio de la Llave,Oriente,34,m,comercial
+147,Itzel Pedraza,Distrito Federal,Centrosur,46,m,comercial
+148,Pablo Polanco Orellana,Nayarit,Occidente,51,h,advance
+149,Claudio Eduardo Bravo Archuleta,Quintana Roo,Sureste,45,h,advance
+150,Cristobal Rubén Carrión,Puebla,Oriente,29,m,advance
+151,Nancy Puga Arenas,Tamaulipas,Noreste,36,m,advance
+152,Eric Germán Rodrígez Treviño,Jalisco,Occidente,64,h,comercial
+153,Fidel Antonio Ceja,Tamaulipas,Noreste,21,h,premier
+154,Daniela de la O,Distrito Federal,Centrosur,73,h,premier
+155,César Sergio Pacheco Prado,Guanajuato,Centronorte,60,h,comercial
+156,Mayte Serrano,Tlaxcala,Oriente,18,m,premier
+157,Miriam Nelly Calderón,Oaxaca,Suroeste,37,h,advance
+158,Isaac Carmona Suárez,Nuevo León,Noreste,44,m,advance
+159,Lic. Martha Hernádez,Querétaro,Centronorte,61,m,comercial
+160,Rolando Aranda,Sonora,Noroeste,78,h,advance
+161,Pilar Orosco Pedroza,Zacatecas,Centronorte,35,m,advance
+162,Elsa Miranda,Hidalgo,Centrosur,59,h,comercial
+163,Cristobal Delgado,Campeche,Sureste,31,m,comercial
+164,Mariana Vanesa Martínez,Chiapas,Suroeste,46,h,premier
+165,Israel Véliz Carbajal,San Luis Potosí,Centronorte,58,h,premier
+166,Rodrigo Collazo,Yucatán,Sureste,25,h,comercial
+167,Gloria Indira Villaseñor Barrera,Coahuila de Zaragoza,Noreste,78,m,comercial
+168,Víctor Anguiano,Sinaloa,Noroeste,85,h,comercial
+169,Josefina Aponte Zepeda,Hidalgo,Centrosur,65,h,advance
+170,Fabiola Loya,Sonora,Noroeste,64,h,premier
+171,Juan Almaraz,Morelos,Centrosur,30,h,comercial
+172,Camila María Luisa Verduzco,Distrito Federal,Centrosur,48,h,comercial
+173,Jos López,Baja California Sur,Noroeste,48,h,advance
+174,Ing. Pamela Chacón,Sonora,Noroeste,61,m,premier
+175,Isabel Duarte Roque,Chiapas,Suroeste,52,h,premier
+176,Carlos Maximiliano Cavazos Raya,Sonora,Noroeste,57,h,advance
+177,Rosalia Indira Grijalva Guardado,Guerrero,Suroeste,70,m,advance
+178,Bruno Gaona Lucero,Hidalgo,Centrosur,18,m,advance
+179,Marco Antonio Casanova Córdova,Querétaro,Centronorte,85,h,comercial
+180,Mario José Emilio Tamez Mejía,Colima,Occidente,76,m,comercial
+181,Francisco Palacios Padrón,Yucatán,Sureste,85,m,comercial
+182,Elisa Coronado,Guerrero,Suroeste,28,m,premier
+183,Nadia Verdugo,Chiapas,Suroeste,25,m,premier
+184,Rodolfo Cisneros,Oaxaca,Suroeste,50,m,premier
+185,Mateo Melgar,Puebla,Oriente,52,h,advance
+186,Dra. Julia Collazo,Campeche,Sureste,60,m,comercial
+187,Lic. Octavio Calderón,Oaxaca,Suroeste,82,h,advance
+188,Uriel Héctor Lomeli,Chiapas,Suroeste,39,m,advance
+189,Zoé Bañuelos,Hidalgo,Centrosur,36,h,advance
+190,Gonzalo Escobedo de la Crúz,Coahuila de Zaragoza,Noreste,82,h,premier
+191,Arcelia Elvia Escalante Samaniego,Nayarit,Occidente,63,m,advance
+192,Débora Liliana Longoria,Jalisco,Occidente,27,m,premier
+193,Esteban Joaquín Vigil Colón,Tamaulipas,Noreste,45,m,advance
+194,Sr. Rafaél de la Torre,Tamaulipas,Noreste,66,h,advance
+195,Cristian Fonseca Jáquez,Nuevo León,Noreste,73,m,premier
+196,Modesto Miguel Ángel Samaniego Padrón,Durango,Noroeste,72,m,premier
+197,José Luis René Valenzuela Navarrete,Durango,Noroeste,71,h,premier
+198,Jaqueline Irene Valadez,Nuevo León,Noreste,46,h,premier
+199,Víctor Rodarte,Guerrero,Suroeste,74,h,premier
+200,Srita. Dolores Molina,Quintana Roo,Sureste,67,h,premier
+201,Mariano Acuña,Guanajuato,Centronorte,21,m,premier
+202,Lorena Arcelia Soria Corral,Veracruz de Ignacio de la Llave,Oriente,72,h,advance
+203,Timoteo Bernabé Pineda Valenzuela,Sinaloa,Noroeste,22,m,advance
+204,Ing. Eloisa Echeverría,Nuevo León,Noreste,61,h,advance
+205,Héctor Soliz,Coahuila de Zaragoza,Noreste,59,m,advance
+206,Sergio Hernán Roque Zarate,Quintana Roo,Sureste,21,m,premier
+207,Ing. Carolina Coronado,Durango,Noroeste,45,m,advance
+208,Esparta Leticia Palacios,Yucatán,Sureste,77,h,advance
+209,Sra. Daniela Villalobos,Campeche,Sureste,37,m,comercial
+210,Aldonza Bustos,Campeche,Sureste,60,m,premier
+211,Lorena Matías,Baja California Sur,Noroeste,54,h,premier
+212,Concepción Juana Vergara,Guanajuato,Centronorte,28,h,premier
+213,Eva Zaragoza,Tamaulipas,Noreste,40,m,advance
+214,Jaime Augusto Montes,Quintana Roo,Sureste,65,h,premier
+215,Ing. Pablo Saavedra,San Luis Potosí,Centronorte,60,m,advance
+216,Sr. Evelio Botello,Quintana Roo,Sureste,51,m,premier
+217,Aurelio Paz,Sonora,Noroeste,28,m,premier
+218,Dr. Alonso Enríquez,Oaxaca,Suroeste,33,h,advance
+219,Manuel Rodrígez,Michoacán de Ocampo,Occidente,78,h,advance
+220,Hernán Montemayor Rascón,Hidalgo,Centrosur,77,m,comercial
+221,Lic. Alta  Gracia Lira,Sonora,Noroeste,24,m,advance
+222,Jerónimo Abraham Jaramillo,Nayarit,Occidente,71,m,comercial
+223,Aurora Berríos,Baja California Sur,Noroeste,58,m,advance
+224,Ing. Alvaro Rendón,Nayarit,Occidente,53,h,comercial
+225,Abel del Valle Brito,México,Centrosur,50,m,advance
+226,Mitzy Saiz Angulo,Quintana Roo,Sureste,52,m,advance
+227,Daniela Esparta Adame Arevalo,San Luis Potosí,Centronorte,41,h,premier
+228,Javier Alvarado,Michoacán de Ocampo,Occidente,54,h,premier
+229,Emilia Rangel Cardenas,México,Centrosur,30,m,comercial
+230,Andrea Zapata,Oaxaca,Suroeste,18,h,premier
+231,Sr. Emiliano Villarreal,Guerrero,Suroeste,45,m,comercial
+232,Pablo Ramón,Yucatán,Sureste,55,h,advance
+233,Emiliano Rolando Aparicio,Chiapas,Suroeste,33,m,comercial
+234,Gabriel Abelardo González Sepúlveda,Jalisco,Occidente,25,h,advance
+235,Elsa Guillermina Candelaria Prado,Morelos,Centrosur,77,m,advance
+236,José Olivera,Campeche,Sureste,58,m,comercial
+237,Rolando Segovia Nevárez,Jalisco,Occidente,20,m,advance
+238,Lic. Jacinto Prieto,Hidalgo,Centrosur,51,h,premier
+239,Caridad Bianca Sisneros de la Garza,San Luis Potosí,Centronorte,68,m,premier
+240,Mariana Orta Estévez,Tlaxcala,Oriente,28,m,premier
+241,Teodoro Rodolfo Vigil,Tlaxcala,Oriente,68,h,premier
+242,Serafín Jaime Varela,Sinaloa,Noroeste,52,m,premier
+243,Jonás Zelaya,Zacatecas,Centronorte,41,m,premier
+244,Angélica Delia Alarcón Samaniego,Chihuahua,Noreste,85,h,comercial
+245,Irene Georgina Valdivia,Querétaro,Centronorte,67,m,advance
+246,Sergio Porfirio Alonso,Jalisco,Occidente,24,h,comercial
+247,Micaela Angélica Rodrígez,Michoacán de Ocampo,Occidente,36,h,comercial
+248,Oswaldo Felipe Brito,Tamaulipas,Noreste,37,h,premier
+249,Dulce María Rolón,Aguascalientes,Centronorte,56,h,comercial
+250,Pedro Vicente Villalpando Alcaraz,Colima,Occidente,76,h,comercial
+251,Dra. Blanca Amador,Puebla,Oriente,31,h,premier
+252,Samuel Luis Leal Ceballos,Campeche,Sureste,26,h,advance
+253,Patricia Cardona Castillo,Sonora,Noroeste,37,m,premier
+254,Pilar Natalia Centeno,Aguascalientes,Centronorte,46,h,comercial
+255,Ing. Adela Medina,Puebla,Oriente,83,m,advance
+256,Porfirio Laboy,San Luis Potosí,Centronorte,41,h,premier
+257,Abraham Botello Lozano,Nuevo León,Noreste,72,m,comercial
+258,Salma Venegas Mayorga,Tabasco,Sureste,48,h,comercial
+259,Dr. Zeferino Paredes,Michoacán de Ocampo,Occidente,80,h,advance
+260,Bernabé Hinojosa,Sonora,Noroeste,47,h,premier
+261,Ing. Javier Serrato,Querétaro,Centronorte,72,m,premier
+262,Rosario de León Alcala,Querétaro,Centronorte,59,h,comercial
+263,Sra. Angélica Corona,Quintana Roo,Sureste,33,h,advance
+264,Ing. Linda Luevano,Aguascalientes,Centronorte,57,h,comercial
+265,Sandra Miriam Prieto Anaya,Durango,Noroeste,62,h,advance
+266,Sra. Carmen Madera,Durango,Noroeste,61,h,comercial
+267,Oswaldo César Toro,Querétaro,Centronorte,50,m,premier
+268,Ana Luisa Valenzuela,Baja California Sur,Noroeste,77,h,comercial
+269,Claudio Federico Trejo,Querétaro,Centronorte,56,h,premier
+270,Raquel Flores Corrales,Michoacán de Ocampo,Occidente,79,h,advance
+271,Noemí Ruby Barraza,Michoacán de Ocampo,Occidente,78,h,comercial
+272,Srita. Guillermina Casillas,Puebla,Oriente,82,m,premier
+273,Aurora de Anda Zepeda,Sinaloa,Noroeste,30,m,premier
+274,Ing. Asunción Gastélum,Durango,Noroeste,18,m,advance
+275,María Elena Cristal Calderón Olmos,Baja California Sur,Noroeste,62,h,advance
+276,Rufino Óliver Lucio,Aguascalientes,Centronorte,72,m,comercial
+277,Lucas Esquivel Negrete,Tamaulipas,Noreste,30,m,comercial
+278,Anabel Francisca Rosales,Hidalgo,Centrosur,28,m,comercial
+279,Laura Concepción Mayorga,Nayarit,Occidente,38,h,advance
+280,Yeni Espinal Nevárez,Guerrero,Suroeste,43,m,premier
+281,Indira Isabela Véliz,Sonora,Noroeste,63,h,comercial
+282,Teodoro José Eduardo Orta,Zacatecas,Centronorte,47,m,premier
+283,Jacobo Pacheco Lugo,Sonora,Noroeste,37,m,advance
+284,Josefina Acuña,Querétaro,Centronorte,75,h,premier
+285,Eduardo Ibarra,Sinaloa,Noroeste,49,h,advance
+286,Eduardo Ángel Ibarra,Aguascalientes,Centronorte,81,m,comercial
+287,Luis Manuel Escalante,Coahuila de Zaragoza,Noreste,85,h,advance
+288,Teresa Úrsula Escobedo,Hidalgo,Centrosur,45,h,comercial
+289,Ing. Gabriela Carreón,Veracruz de Ignacio de la Llave,Oriente,22,h,comercial
+290,Dra. Marisela Negrón,Zacatecas,Centronorte,56,m,advance
+291,Bruno Guajardo,Coahuila de Zaragoza,Noreste,53,h,premier
+292,Elsa Sáenz Bermúdez,Durango,Noroeste,71,h,premier
+293,René Germán Bahena,Zacatecas,Centronorte,66,m,comercial
+294,Maximiliano Gustavo Samaniego Robledo,Zacatecas,Centronorte,69,h,premier
+295,Dulce María Daniela Quintana,Durango,Noroeste,74,h,comercial
+296,Amanda Magaña,Tlaxcala,Oriente,37,m,premier
+297,María del Carmen Hilda Collazo,Nayarit,Occidente,33,m,advance
+298,Violeta Helena Altamirano,Yucatán,Sureste,71,h,advance
+299,Maximiliano Nava Santillán,Veracruz de Ignacio de la Llave,Oriente,74,h,premier
+300,Ing. Silvano Frías,Yucatán,Sureste,68,h,advance
+301,Srita. Liliana Becerra,Baja California,Noroeste,75,h,premier
+302,Eloisa Micaela Escamilla,Querétaro,Centronorte,60,m,premier
+303,Lic. Fidel Guajardo,Aguascalientes,Centronorte,23,h,comercial
+304,Marcos Adán Mejía,Baja California Sur,Noroeste,38,h,comercial
+305,Ofelia Arredondo,México,Centrosur,83,m,comercial
+306,Rosa Noelia Sotelo Calderón,Puebla,Oriente,18,m,comercial
+307,Ing. Delia Estévez,Guerrero,Suroeste,52,m,advance
+308,Esperanza Ana Luisa Calderón Rosas,Chiapas,Suroeste,62,h,comercial
+309,Lic. Gustavo Alcala,Tabasco,Sureste,40,m,premier
+310,Trinidad Mariana Ballesteros Hurtado,Hidalgo,Centrosur,29,h,comercial
+311,Antonia Fabiola Ojeda Valenzuela,Veracruz de Ignacio de la Llave,Oriente,33,m,comercial
+312,José Manuél Lugo,Sonora,Noroeste,23,h,premier
+313,Alejandro José María Yáñez,Durango,Noroeste,39,m,comercial
+314,Lourdes Sofía Abreu,Tabasco,Sureste,70,h,advance
+315,Sr. Héctor Holguín,Tabasco,Sureste,70,m,advance
+316,Ing. Jorge Luis Gutiérrez,Chiapas,Suroeste,27,m,premier
+317,Israel José Emilio Frías Navarrete,Chiapas,Suroeste,81,m,comercial
+318,Judith Zoé Soliz,Durango,Noroeste,71,h,advance
+319,Tania María Elena Miranda,Nayarit,Occidente,77,m,comercial
+320,Elisa Urías,Quintana Roo,Sureste,33,m,advance
+321,Liliana Abrego Bermúdez,Zacatecas,Centronorte,41,h,advance
+322,Hugo Arturo Leiva,Tabasco,Sureste,42,m,premier
+323,Angélica Miriam Macías Guerrero,Hidalgo,Centrosur,74,h,advance
+324,Natalia Marisela Bétancourt,Zacatecas,Centronorte,57,m,advance
+325,Ing. Samuel Peña,Michoacán de Ocampo,Occidente,27,m,comercial
+326,Beatriz Virginia Mascareñas Cepeda,Chihuahua,Noreste,83,h,comercial
+327,Gustavo Ozuna Ochoa,Baja California Sur,Noroeste,47,h,advance
+328,Josefina Arenas Chávez,Veracruz de Ignacio de la Llave,Oriente,61,m,comercial
+329,Marisela Wendolin Viera Palomino,Nayarit,Occidente,21,m,comercial
+330,Bernardo Arevalo Anguiano,Oaxaca,Suroeste,53,h,advance
+331,Olivia Collado Ocampo,Nayarit,Occidente,42,h,comercial
+332,Sr. Patricio Ulibarri,Guerrero,Suroeste,44,m,advance
+333,Ing. Héctor Echeverría,Aguascalientes,Centronorte,40,h,advance
+334,Martha Yolanda Alvarado Cazares,México,Centrosur,67,h,comercial
+335,Sr. Guillermo Quiñones,Tamaulipas,Noreste,66,m,premier
+336,Alfonso Peña,Sonora,Noroeste,28,m,advance
+337,Julio Augusto Villaseñor Toledo,Distrito Federal,Centrosur,37,h,advance
+338,Jorge Molina de Anda,Tamaulipas,Noreste,82,m,advance
+339,Pablo Zedillo Arellano,Puebla,Oriente,41,m,premier
+340,Pamela Acevedo Maestas,Baja California Sur,Noroeste,44,h,comercial
+341,Alonso Bernabé Olmos,Baja California Sur,Noroeste,40,h,comercial
+342,Gonzalo Jos Santana Mota,Hidalgo,Centrosur,25,m,advance
+343,Carla Varela Jáquez,Colima,Occidente,66,h,premier
+344,Isabel Piña Zúñiga,Yucatán,Sureste,59,m,comercial
+345,Salvador Meza,Tabasco,Sureste,29,m,comercial
+346,Dra. Sara Candelaria,Querétaro,Centronorte,50,h,premier
+347,Anabel Débora Cordero,Tamaulipas,Noreste,62,h,advance
+348,Fabiola Mónica Zamora Rascón,México,Centrosur,58,h,advance
+349,Dra. Alejandra Reyna,Durango,Noroeste,61,h,premier
+350,Sofía Mora,Hidalgo,Centrosur,18,h,comercial
+351,Srita. María Teresa Aponte,Distrito Federal,Centrosur,63,m,advance
+352,Ing. Rufino Abreu,Zacatecas,Centronorte,20,h,premier
+353,Guillermo Meléndez,Aguascalientes,Centronorte,63,h,premier
+354,Dr. Sergio Gamez,Oaxaca,Suroeste,22,m,premier
+355,Andrea Magaña,Colima,Occidente,66,h,advance
+356,Victoria Socorro Zambrano Aguayo,Querétaro,Centronorte,20,h,premier
+357,César Mauro Marrero,Hidalgo,Centrosur,22,h,premier
+358,Adán Alvarez,Coahuila de Zaragoza,Noreste,63,h,premier
+359,Violeta Lucero Gamboa,Michoacán de Ocampo,Occidente,53,h,premier
+360,Octavio Coronado Núñez,Baja California,Noroeste,75,h,advance
+361,José Luis Fierro Romero,Aguascalientes,Centronorte,46,h,advance
+362,Tania Centeno,Guanajuato,Centronorte,58,m,comercial
+363,Carla Adela Puente Bustamante,Chiapas,Suroeste,41,h,comercial
+364,Augusto Enrique Abrego,Aguascalientes,Centronorte,56,h,comercial
+365,Dra. Helena Quesada,Jalisco,Occidente,72,m,comercial
+366,Srita. Nadia Godínez,Durango,Noroeste,85,h,advance
+367,Alicia Leonor Llamas,Morelos,Centrosur,30,h,advance
+368,Estela Verónica Rangel Zúñiga,Guanajuato,Centronorte,74,h,advance
+369,Soledad Catalina Lozano Saldivar,México,Centrosur,27,h,advance
+370,Lic. Roberto Valenzuela,Sonora,Noroeste,20,h,comercial
+371,Bernardo Castro Gallegos,Oaxaca,Suroeste,48,m,comercial
+372,Noemí Cristal Mondragón,Campeche,Sureste,39,h,advance
+373,Rosalia López,Yucatán,Sureste,48,h,advance
+374,Dr. Gilberto Galindo,Querétaro,Centronorte,23,h,premier
+375,Emilia Ana Leiva,Distrito Federal,Centrosur,25,h,premier
+376,Zacarías Hinojosa Puente,Oaxaca,Suroeste,19,h,premier
+377,Lorena Ruby Zavala,Yucatán,Sureste,55,m,premier
+378,Alejandra Paola de la Torre,Morelos,Centrosur,65,h,comercial
+379,Cristian Zamora Naranjo,Tamaulipas,Noreste,70,m,advance
+380,Irma Susana Partida,Colima,Occidente,78,h,comercial
+381,René Wilfrido Benítez,Tamaulipas,Noreste,66,m,comercial
+382,Adela Cazares Linares,Zacatecas,Centronorte,21,m,premier
+383,Alfonso Borrego Aragón,Zacatecas,Centronorte,42,m,comercial
+384,Alonso Luis Miguel Escalante,Tlaxcala,Oriente,56,h,comercial
+385,Cristal Ulibarri,Durango,Noroeste,57,m,comercial
+386,Salvador Saiz,Morelos,Centrosur,26,m,comercial
+387,Juan Carlos Miguel Ángel Almaraz Aranda,Durango,Noroeste,72,h,advance
+388,Esther Maya Vanegas,México,Centrosur,59,m,premier
+389,María José Carlota Sierra,Oaxaca,Suroeste,71,m,comercial
+390,Delia Pérez,Nuevo León,Noreste,34,m,advance
+391,Luis Manuel Arriaga,Distrito Federal,Centrosur,53,m,advance
+392,Esperanza Amelia Jaimes,Distrito Federal,Centrosur,22,h,premier
+393,Salma Ivonne Valverde Quesada,Guanajuato,Centronorte,22,h,comercial
+394,Gerónimo Verduzco,Morelos,Centrosur,30,h,comercial
+395,Lic. Francisco Javier Regalado,San Luis Potosí,Centronorte,52,h,comercial
+396,Aldonza Beatriz Hernádez,Querétaro,Centronorte,24,h,premier
+397,Lucía Valencia Ramírez,Sinaloa,Noroeste,81,h,advance
+398,Lucas Flavio Terán Valadez,Tabasco,Sureste,46,h,advance
+399,Juan Carlos Wilfrido Molina Regalado,Puebla,Oriente,49,m,comercial
+400,Lucía Jasso de la Fuente,San Luis Potosí,Centronorte,37,h,advance
+401,Omar Teodoro Malave Mascareñas,Chihuahua,Noreste,67,h,premier
+402,Alta  Gracia Bernal Avilés,Durango,Noroeste,36,h,comercial
+403,Aurelio Iván Matías Cervántez,Durango,Noroeste,62,m,premier
+404,Teresa Irene Valencia,Durango,Noroeste,27,m,premier
+405,Ing. Estela Jasso,Guanajuato,Centronorte,26,h,premier
+406,María Cristina Calderón Pérez,Coahuila de Zaragoza,Noreste,40,m,comercial
+407,Ing. Rebeca Salcido,Yucatán,Sureste,32,m,premier
+408,Soledad Palomino Nazario,Aguascalientes,Centronorte,75,m,comercial
+409,Aurelio Samuel Noriega,Guerrero,Suroeste,63,m,premier
+410,Lucía Zamudio,Chihuahua,Noreste,25,h,premier
+411,Clemente Fidel Rodarte Rocha,Morelos,Centrosur,73,m,comercial
+412,Srita. Reina Armas,México,Centrosur,23,m,premier
+413,Sra. Guillermina Avilés,Guerrero,Suroeste,85,h,premier
+414,Aurora Irene Sandoval Vanegas,Aguascalientes,Centronorte,82,m,premier
+415,Lic. Óliver Arguello,Michoacán de Ocampo,Occidente,49,m,comercial
+416,Dra. Juana Galarza,Jalisco,Occidente,23,m,comercial
+417,Luis Manuel Saldaña Fierro,Sinaloa,Noroeste,52,m,comercial
+418,Elisa Reynoso Urías,Distrito Federal,Centrosur,52,m,comercial
+419,Ariadna Limón,Chiapas,Suroeste,47,m,premier
+420,Dr. José Manuél Escobar,México,Centrosur,37,m,premier
+421,Dolores Vázquez,Aguascalientes,Centronorte,49,h,comercial
+422,Benito Alvarez León,Tlaxcala,Oriente,43,m,advance
+423,Ing. Juan Carlos Mendoza,Michoacán de Ocampo,Occidente,85,m,comercial
+424,Abigail Zedillo Ochoa,Baja California Sur,Noroeste,23,m,comercial
+425,Alma Calderón,Tabasco,Sureste,53,m,advance
+426,Abraham Bueno,Yucatán,Sureste,65,h,advance
+427,Elvia Rosales Toledo,Guerrero,Suroeste,67,m,premier
+428,Abigail Inés Moreno Cornejo,Michoacán de Ocampo,Occidente,72,h,premier
+429,René Marco Antonio García,Puebla,Oriente,33,h,premier
+430,Clemente Urbina Moreno,Nayarit,Occidente,31,h,comercial
+431,Pascual Montaño,Quintana Roo,Sureste,52,m,premier
+432,Aldonza Yuridia Arce,Nayarit,Occidente,32,m,premier
+433,Francisco Pascual Parra,Chiapas,Suroeste,39,m,comercial
+434,Óscar Mascareñas Zúñiga,Yucatán,Sureste,85,h,premier
+435,Abigail Cazares,Tamaulipas,Noreste,33,h,premier
+436,Ing. Carlos Ruiz,Yucatán,Sureste,46,h,premier
+437,Óliver Aurelio Delgado,Guanajuato,Centronorte,25,h,advance
+438,Hermelinda Casas,Jalisco,Occidente,63,m,premier
+439,Samuel Almonte,Yucatán,Sureste,71,m,advance
+440,Abraham José María Lugo Olivo,Querétaro,Centronorte,62,h,premier
+441,Amanda Sessa Padrón,Guanajuato,Centronorte,85,h,advance
+442,Gabriel Gabriel Vega Arguello,Guerrero,Suroeste,32,h,premier
+443,Lic. Berta Jasso,Sonora,Noroeste,44,h,premier
+444,Nancy Mitzy Beltrán Benavídez,Yucatán,Sureste,43,m,premier
+445,Luis Miguel Israel Almanza Salinas,Tamaulipas,Noreste,61,m,comercial
+446,Graciela Cristina Rojo,San Luis Potosí,Centronorte,58,m,comercial
+447,Caridad Helena Venegas Ballesteros,San Luis Potosí,Centronorte,76,h,premier
+448,Tania Briones,Veracruz de Ignacio de la Llave,Oriente,34,h,premier
+449,Rosa Raquel Sosa,Zacatecas,Centronorte,56,m,premier
+450,Aurora Zamudio,Sinaloa,Noroeste,65,h,premier
+451,Minerva Estrada,Puebla,Oriente,29,h,advance
+452,Esteban Contreras Cruz,Querétaro,Centronorte,54,h,premier
+453,Dra. Cristal Samaniego,Tlaxcala,Oriente,61,h,premier
+454,Bruno José Pedroza,Guerrero,Suroeste,28,h,comercial
+455,Leonor Cortés Leiva,Morelos,Centrosur,80,m,premier
+456,Rodrigo Jiménez Lomeli,Tlaxcala,Oriente,72,h,advance
+457,Ing. Teodoro Jurado,Tabasco,Sureste,78,m,premier
+458,Roberto Cornelio Noriega,Guerrero,Suroeste,52,m,premier
+459,Ruby Peña,Guanajuato,Centronorte,27,h,advance
+460,Araceli Susana Mireles Longoria,Chihuahua,Noreste,77,m,premier
+461,Pablo Lugo Báez,Quintana Roo,Sureste,24,h,comercial
+462,Juana Robledo Griego,Aguascalientes,Centronorte,24,m,premier
+463,Evelio Sotelo Barajas,Baja California Sur,Noroeste,65,h,comercial
+464,Clara Nadia Casanova,Tamaulipas,Noreste,33,h,premier
+465,Timoteo Adán Covarrubias,Aguascalientes,Centronorte,20,h,premier
+466,Jaqueline Nayeli Gollum Balderas,Distrito Federal,Centrosur,27,m,comercial
+467,Lic. Manuel Solorzano,Nayarit,Occidente,30,m,comercial
+468,Esteban Posada,Sonora,Noroeste,47,m,advance
+469,Judith Estefanía Cardenas,Baja California,Noroeste,34,m,comercial
+470,Dr. Genaro Santana,Sonora,Noroeste,85,m,comercial
+471,Julia Elisa Posada Elizondo,Tlaxcala,Oriente,47,m,advance
+472,Dr. Gregorio Guajardo,Guanajuato,Centronorte,41,h,premier
+473,Bernardo Mascareñas Raya,Nuevo León,Noreste,52,m,advance
+474,Elvia Salgado,Jalisco,Occidente,42,h,comercial
+475,Roberto Vargas,Hidalgo,Centrosur,37,m,premier
+476,Benjamín Chapa,Michoacán de Ocampo,Occidente,66,m,advance
+477,Pedro Soria Bravo,Tabasco,Sureste,43,h,premier
+478,Hugo Yáñez,Morelos,Centrosur,18,m,comercial
+479,Esther Cristal Sarabia Cuellar,Tabasco,Sureste,50,h,comercial
+480,Samuel Pedro Velázquez,Nuevo León,Noreste,27,h,premier
+481,María Elena Zavala Sierra,Quintana Roo,Sureste,75,m,premier
+482,Irene Farías Galarza,Zacatecas,Centronorte,21,m,premier
+483,Bernardo Adalberto Medina,Distrito Federal,Centrosur,45,h,advance
+484,Karina Mercedes Ramón Gollum,Veracruz de Ignacio de la Llave,Oriente,64,h,advance
+485,Caridad Ana María Rodríguez Badillo,México,Centrosur,32,h,premier
+486,Jaime Oswaldo Quiñónez Navarro,Oaxaca,Suroeste,24,m,comercial
+487,Wilfrido César Padrón Holguín,Guanajuato,Centronorte,83,h,comercial
+488,Nadia Verónica Batista,Veracruz de Ignacio de la Llave,Oriente,37,h,premier
+489,Santiago Raúl Olivera Téllez,Tlaxcala,Oriente,78,h,premier
+490,Raúl Cristian de Jesús,San Luis Potosí,Centronorte,39,m,premier
+491,Lic. Reina Alva,Zacatecas,Centronorte,82,m,premier
+492,Josefina Bétancourt Olivo,Sonora,Noroeste,54,h,advance
+493,Mayte Angélica Romero,Puebla,Oriente,78,h,advance
+494,Dra. Abril Patiño,Tlaxcala,Oriente,23,h,premier
+495,Citlali Zelaya,Tamaulipas,Noreste,83,m,advance
+496,Srita. Olivia Lebrón,Tabasco,Sureste,83,h,comercial
+497,Marisol Elena Gaitán,México,Centrosur,58,m,comercial
+498,Ing. Ana María Valencia,Querétaro,Centronorte,35,h,comercial
+499,Pedro Rubén de la Garza,Querétaro,Centronorte,37,h,premier
+500,Ing. Adán Vázquez,Guanajuato,Centronorte,66,m,comercial
+501,Daniel Óscar Miranda,Sinaloa,Noroeste,70,m,comercial
+502,Sr. Gilberto Vergara,Tlaxcala,Oriente,62,h,advance
+503,Esteban Garrido Borrego,Zacatecas,Centronorte,34,m,comercial
+504,Gustavo Carvajal,Nayarit,Occidente,83,m,advance
+505,Eugenio Israel Ramón Gracia,Yucatán,Sureste,22,m,advance
+506,Eva Carla Enríquez Rojas,Oaxaca,Suroeste,71,h,advance
+507,Daniel Augusto Tapia Ocasio,Chiapas,Suroeste,28,h,premier
+508,Srita. Vanesa Garza,Aguascalientes,Centronorte,67,m,comercial
+509,Eugenia Castro,Chihuahua,Noreste,48,m,premier
+510,Delia Flórez,Morelos,Centrosur,85,m,comercial
+511,Sr. Agustín Rodríguez,Puebla,Oriente,73,h,comercial
+512,Benito Sergio Casillas Carrera,Colima,Occidente,28,m,advance
+513,Emiliano Rosario Ferrer,Durango,Noroeste,67,m,premier
+514,Felix Valencia Sauceda,Oaxaca,Suroeste,53,h,premier
+515,Frida Claudia de Anda,Yucatán,Sureste,73,h,advance
+516,Teodoro Jorge Menéndez,Campeche,Sureste,59,h,premier
+517,Dolores Isabela Fajardo,Distrito Federal,Centrosur,68,m,advance
+518,Lic. Evelio Zavala,Veracruz de Ignacio de la Llave,Oriente,51,h,advance
+519,Mauricio Hernán Zayas Caldera,Veracruz de Ignacio de la Llave,Oriente,53,m,comercial
+520,Aurora Abigail Sierra,Oaxaca,Suroeste,75,h,comercial
+521,Laura Ruiz Ontiveros,Baja California,Noroeste,64,m,advance
+522,Nicolás Frías Ríos,Veracruz de Ignacio de la Llave,Oriente,84,h,comercial
+523,Úrsula Toro,Colima,Occidente,64,h,advance
+524,Eloy Ramiro Vaca Rodrígez,Colima,Occidente,53,m,advance
+525,Alonso Jos Caballero Arteaga,Yucatán,Sureste,64,h,premier
+526,Lic. Silvia Bahena,Durango,Noroeste,36,m,comercial
+527,Esteban Villalobos Negrón,Coahuila de Zaragoza,Noreste,45,h,comercial
+528,Alfonso Uriel Osorio Briones,Guanajuato,Centronorte,71,m,premier
+529,Víctor Arturo Amaya Pantoja,Veracruz de Ignacio de la Llave,Oriente,27,h,comercial
+530,Tomás Maximiliano Juárez Jaimes,Querétaro,Centronorte,18,m,advance
+531,María Roque,Campeche,Sureste,70,m,comercial
+532,Yolanda Florencia Centeno Pabón,Quintana Roo,Sureste,74,h,comercial
+533,Nadia Velásquez Pelayo,Veracruz de Ignacio de la Llave,Oriente,82,h,advance
+534,Humberto Marco Antonio Castañeda Rivero,Chihuahua,Noreste,29,h,comercial
+535,Lic. Alfredo Prado,Morelos,Centrosur,68,m,comercial
+536,Lic. Javier Ávalos,Baja California,Noroeste,81,m,comercial
+537,Mateo Octavio Treviño,Chiapas,Suroeste,81,h,advance
+538,Fabiola Wendolin Peña,Tlaxcala,Oriente,82,m,comercial
+539,Sra. Ofelia Solorzano,Tlaxcala,Oriente,23,h,premier
+540,Ivonne Mónica Partida Carrera,México,Centrosur,43,m,comercial
+541,Sr. Francisco Canales,Coahuila de Zaragoza,Noreste,34,m,advance
+542,Rufino Valdivia,Morelos,Centrosur,33,h,premier
+543,Ing. Claudio Galván,Tamaulipas,Noreste,49,h,advance
+544,Diego Abreu,Aguascalientes,Centronorte,80,h,premier
+545,María Elena Alvarado,Aguascalientes,Centronorte,38,m,premier
+546,Lic. Virginia Gollum,Michoacán de Ocampo,Occidente,39,h,comercial
+547,Adriana Estela Rojas,Zacatecas,Centronorte,30,m,premier
+548,Dra. Rebeca Collazo,Jalisco,Occidente,79,h,comercial
+549,Esparta Débora Alarcón,Durango,Noroeste,83,m,comercial
+550,Srita. Irma Armenta,Hidalgo,Centrosur,51,h,comercial
+551,Genaro Nicolás Ponce Torres,Tlaxcala,Oriente,25,h,advance
+552,Sra. Marcela Villarreal,Aguascalientes,Centronorte,70,h,premier
+553,Inés Valencia Quintanilla,Tlaxcala,Oriente,38,m,comercial
+554,Srita. Ivonne Anaya,Veracruz de Ignacio de la Llave,Oriente,66,h,premier
+555,Irma Rosales Aragón,Chiapas,Suroeste,77,h,premier
+556,Nancy Santana,Quintana Roo,Sureste,59,m,premier
+557,Salma Diana Corona,Zacatecas,Centronorte,47,m,comercial
+558,Jorge Timoteo Pacheco Montañez,Morelos,Centrosur,35,h,premier
+559,Dr. Jacobo Barajas,Nuevo León,Noreste,19,h,comercial
+560,Bianca Echeverría Villalobos,Guanajuato,Centronorte,72,h,advance
+561,Citlali Mónica Tamayo Garibay,Tlaxcala,Oriente,30,h,premier
+562,Cornelio Estrada Ocasio,Zacatecas,Centronorte,75,m,advance
+563,Martín Mota Flores,Baja California Sur,Noroeste,39,m,advance
+564,Emilia Raya,Distrito Federal,Centrosur,66,h,premier
+565,Leonor Mitzy Olivas,Chihuahua,Noreste,72,h,premier
+566,Israel Ontiveros,Jalisco,Occidente,58,h,comercial
+567,Caridad Susana Cadena Valles,Chiapas,Suroeste,63,m,advance
+568,Sra. Delia Altamirano,Baja California,Noroeste,36,h,advance
+569,Francisco Piña Ortiz,Tabasco,Sureste,85,m,comercial
+570,Reynaldo Rivero Muro,Sonora,Noroeste,57,h,advance
+571,Joaquín Ernesto Meraz Vigil,Sonora,Noroeste,77,m,comercial
+572,Hilda Reina Urbina Ochoa,Tamaulipas,Noreste,59,h,premier
+573,Inés Córdova Rendón,Sinaloa,Noroeste,34,m,premier
+574,Dulce Anabel Mercado Zúñiga,Guanajuato,Centronorte,64,h,advance
+575,Sonia Figueroa Curiel,Michoacán de Ocampo,Occidente,64,m,comercial
+576,Adalberto Adán Cedillo,Tabasco,Sureste,80,m,advance
+577,Jorge Bétancourt Guillen,Michoacán de Ocampo,Occidente,33,h,advance
+578,Soledad Rocha,Nayarit,Occidente,32,h,comercial
+579,Ruby Dulce Alba,Tabasco,Sureste,65,h,comercial
+580,Berta María Arriaga Terrazas,Querétaro,Centronorte,20,m,advance
+581,Bruno Terrazas,Querétaro,Centronorte,26,h,comercial
+582,Dra. Catalina Ramón,San Luis Potosí,Centronorte,50,h,comercial
+583,Lic. Federico Rodríquez,Distrito Federal,Centrosur,57,m,premier
+584,Santiago Andrés Melgar,Tabasco,Sureste,42,h,advance
+585,Gerardo Agustín Vallejo,Aguascalientes,Centronorte,72,h,comercial
+586,Evelio Aldo Villagómez,Baja California Sur,Noroeste,42,h,premier
+587,Leonor Dulce Tamayo Olivera,Querétaro,Centronorte,37,h,comercial
+588,Flavio Blanco Guevara,Morelos,Centrosur,37,m,premier
+589,Sra. Isabel Vela,Aguascalientes,Centronorte,74,m,premier
+590,Nicolás Oswaldo Galindo Rolón,Aguascalientes,Centronorte,34,m,advance
+591,Yolanda Arcelia Quiroz,Chiapas,Suroeste,20,m,comercial
+592,Marcos Leonardo Oquendo,Baja California,Noroeste,60,m,comercial
+593,Gabriel Bernardo Lucero,Zacatecas,Centronorte,29,h,advance
+594,Emiliano Hernán Zambrano Rosado,Hidalgo,Centrosur,28,h,premier
+595,Isabela Esparta Durán Menchaca,Distrito Federal,Centrosur,66,m,premier
+596,Ramón Valentín,Colima,Occidente,20,h,premier
+597,Nicolás Sergio Carmona,Colima,Occidente,47,m,premier
+598,César Portillo Valentín,Querétaro,Centronorte,79,m,premier
+599,Rosario Tania Sosa,Guerrero,Suroeste,56,h,advance
+600,Ing. Andrea Santana,Guanajuato,Centronorte,28,m,comercial
+601,Timoteo Martín Reynoso Bermúdez,Tabasco,Sureste,20,h,advance
+602,María del Carmen Badillo Zelaya,Zacatecas,Centronorte,48,m,advance
+603,Ivonne Guadalupe Guillen,Sonora,Noroeste,28,h,premier
+604,Judith Clara Casares Villareal,Michoacán de Ocampo,Occidente,23,h,advance
+605,Ing. Óscar Burgos,Nayarit,Occidente,31,m,premier
+606,José Manuél Ontiveros Soria,Oaxaca,Suroeste,58,m,premier
+607,Serafín Urrutia,Baja California,Noroeste,84,m,premier
+608,Jonás Armendáriz,Nuevo León,Noreste,71,m,premier
+609,Lic. Sara Garibay,Querétaro,Centronorte,21,h,advance
+610,Elsa Burgos Velasco,Hidalgo,Centrosur,45,m,premier
+611,Ruby Micaela Quesada,Sinaloa,Noroeste,38,h,premier
+612,Ing. Sergio Guillen,Campeche,Sureste,75,h,advance
+613,Gilberto Quezada,Hidalgo,Centrosur,31,m,premier
+614,Eric Montoya,Campeche,Sureste,80,m,premier
+615,Ing. Hermelinda Rivas,Nayarit,Occidente,46,m,premier
+616,Horacio Oswaldo Ayala,Coahuila de Zaragoza,Noreste,80,h,premier
+617,Ing. Armando Tamayo,Hidalgo,Centrosur,49,m,comercial
+618,Jerónimo Rentería Olvera,Baja California Sur,Noroeste,45,h,comercial
+619,Georgina Fuentes Marroquín,Aguascalientes,Centronorte,74,m,comercial
+620,Dr. Jonás Cisneros,Tlaxcala,Oriente,30,m,advance
+621,Agustín Parra Longoria,Querétaro,Centronorte,77,m,premier
+622,Ing. Eugenia Páez,Colima,Occidente,64,h,advance
+623,Lic. Francisco Javier Lebrón,Quintana Roo,Sureste,83,m,premier
+624,Espartaco Pulido,Coahuila de Zaragoza,Noreste,46,m,premier
+625,Timoteo Carbajal,Querétaro,Centronorte,53,h,comercial
+626,Indira Nayeli Hurtado,Nuevo León,Noreste,33,h,advance
+627,José Emilio Espartaco Amaya Fuentes,Nayarit,Occidente,59,m,comercial
+628,Celia Débora Serrato Longoria,Sonora,Noroeste,23,h,premier
+629,Elias Abraham Samaniego,San Luis Potosí,Centronorte,31,m,comercial
+630,Cornelio Bernabé Cano Razo,Guanajuato,Centronorte,61,m,comercial
+631,Ing. Jacinto Naranjo,Jalisco,Occidente,70,h,premier
+632,María José Dulce Barraza Briseño,Sonora,Noroeste,72,m,comercial
+633,Roberto Daniel Valle,Oaxaca,Suroeste,76,m,comercial
+634,Sra. Sofía Cabán,Sonora,Noroeste,84,h,advance
+635,Darío Aldo Noriega Salcido,Quintana Roo,Sureste,80,m,advance
+636,Aldo Jacinto Duarte,Aguascalientes,Centronorte,30,m,advance
+637,Abel Valadez,Oaxaca,Suroeste,79,m,premier
+638,Bruno Carvajal Garza,Distrito Federal,Centrosur,79,h,premier
+639,Humberto Fernando Olivárez Nazario,Sinaloa,Noroeste,48,m,premier
+640,José Eduardo Adalberto Gutiérrez,Distrito Federal,Centrosur,30,h,comercial
+641,Perla Alcaraz,Guanajuato,Centronorte,67,m,advance
+642,Pablo Perales Contreras,Sinaloa,Noroeste,55,h,premier
+643,Úrsula Aldonza Quiñones,Guanajuato,Centronorte,32,m,comercial
+644,Sr. Zacarías Saldivar,Nayarit,Occidente,65,h,premier
+645,Dra. Yeni Verduzco,Sinaloa,Noroeste,85,h,premier
+646,Nayeli Corrales Regalado,Aguascalientes,Centronorte,43,h,advance
+647,Óscar Quiñones,Hidalgo,Centrosur,83,m,premier
+648,Vanesa Limón Serna,Distrito Federal,Centrosur,20,h,comercial
+649,Sr. Gabino Gaytán,Oaxaca,Suroeste,29,m,comercial
+650,Trinidad Muñiz,Hidalgo,Centrosur,33,m,advance
+651,Indira Dalia Sáenz,Sonora,Noroeste,55,m,advance
+652,Adán Quesada,Puebla,Oriente,55,h,advance
+653,Vanesa Andrea Cabán Vargas,Tlaxcala,Oriente,64,m,comercial
+654,Concepción Liliana Domínguez,Tlaxcala,Oriente,36,h,premier
+655,Rubén Córdova,San Luis Potosí,Centronorte,20,m,premier
+656,Dr. Mauro Cervantes,Zacatecas,Centronorte,21,h,premier
+657,Débora Verónica Castellanos Ulloa,México,Centrosur,33,h,comercial
+658,Gabriela Santillán Jáquez,Chiapas,Suroeste,60,m,premier
+659,Dr. Ramiro Manzanares,México,Centrosur,58,h,premier
+660,Mitzy Vásquez,Tabasco,Sureste,20,h,comercial
+661,Paulina Ojeda Sarabia,Tamaulipas,Noreste,77,m,advance
+662,Agustín Partida de la Torre,Tamaulipas,Noreste,85,m,comercial
+663,Dra. Rosalia Valentín,Yucatán,Sureste,84,h,advance
+664,María José Guadalupe Escobar,Hidalgo,Centrosur,57,m,comercial
+665,Natalia Suárez de la Garza,Yucatán,Sureste,54,h,comercial
+666,José María Leonel Murillo Ávalos,Baja California Sur,Noroeste,59,h,premier
+667,Dr. Gonzalo Casárez,Guerrero,Suroeste,71,m,premier
+668,Nayeli Alicia Ferrer,San Luis Potosí,Centronorte,63,h,comercial
+669,Araceli Luevano,Nayarit,Occidente,40,h,premier
+670,Wilfrido Avilés Barrientos,Sonora,Noroeste,60,h,advance
+671,Lucas Barrientos Fernández,Michoacán de Ocampo,Occidente,54,h,comercial
+672,Roberto Augusto Luna Carrasco,Puebla,Oriente,70,m,advance
+673,Ana Montemayor,Jalisco,Occidente,67,m,advance
+674,Ramón Solano Batista,Durango,Noroeste,28,m,premier
+675,Mercedes Hernandes,Durango,Noroeste,29,h,advance
+676,Julio Ocampo Salcido,Sinaloa,Noroeste,45,m,comercial
+677,Anabel Hidalgo,Baja California Sur,Noroeste,70,m,premier
+678,Srita. Noelia Batista,Quintana Roo,Sureste,36,m,comercial
+679,Alvaro Arenas Saavedra,Chihuahua,Noreste,34,h,premier
+680,Marco Antonio Adame Jasso,Oaxaca,Suroeste,85,m,premier
+681,Aldonza Valadez,Querétaro,Centronorte,64,h,advance
+682,José María Modesto Jiménez Zamora,Guanajuato,Centronorte,50,h,comercial
+683,Natalia Ferrer,Querétaro,Centronorte,71,h,comercial
+684,Lilia Caballero Ureña,Veracruz de Ignacio de la Llave,Oriente,68,m,comercial
+685,Sra. Vanesa Carbajal,Sinaloa,Noroeste,29,h,advance
+686,Homero Escobedo Mora,Oaxaca,Suroeste,54,h,comercial
+687,Israel Cornelio Esquibel,Jalisco,Occidente,44,m,advance
+688,Graciela Clara Orellana Posada,Chihuahua,Noreste,59,h,advance
+689,Carla Pizarro Flórez,Campeche,Sureste,76,h,comercial
+690,Srita. Lilia Arreola,San Luis Potosí,Centronorte,69,h,premier
+691,Francisco Javier Leiva Candelaria,Guanajuato,Centronorte,58,h,advance
+692,Espartaco Omar Calderón Campos,Tlaxcala,Oriente,66,h,premier
+693,Pascual Almanza,Zacatecas,Centronorte,43,m,comercial
+694,Juana Casanova,Sinaloa,Noroeste,28,m,comercial
+695,Ing. Samuel Ceballos,Jalisco,Occidente,71,h,comercial
+696,Renato Gregorio Jimínez Ordóñez,Nuevo León,Noreste,53,m,comercial
+697,Bianca Adame Saiz,Chihuahua,Noreste,28,m,premier
+698,Isaac Duarte,Sonora,Noroeste,73,h,advance
+699,Patricia Salgado,Jalisco,Occidente,54,h,premier
+700,Natalia Araceli Nevárez Jáquez,Tabasco,Sureste,25,m,premier
+701,Omar Frías Lebrón,Veracruz de Ignacio de la Llave,Oriente,60,h,advance
+702,Esperanza Laura Bañuelos Piña,Chiapas,Suroeste,23,m,premier
+703,Mateo Ochoa Saiz,Baja California Sur,Noroeste,69,m,premier
+704,Alicia Ana María Tamez Velasco,Tlaxcala,Oriente,65,h,comercial
+705,Fabiola Guzmán,Guerrero,Suroeste,80,m,premier
+706,Sra. Violeta Miranda,Distrito Federal,Centrosur,32,h,advance
+707,Juan Carlos Ricardo Miramontes Escobar,Chiapas,Suroeste,52,h,premier
+708,Sra. Dulce Pichardo,Nuevo León,Noreste,18,m,advance
+709,Flavio Timoteo Orellana Armas,Nuevo León,Noreste,45,m,advance
+710,Eduardo Rafaél Puga,Aguascalientes,Centronorte,32,h,advance
+711,Vicente Tijerina,San Luis Potosí,Centronorte,26,m,advance
+712,Miguel Ángel Rangel Badillo,Nayarit,Occidente,79,h,advance
+713,Bernardo Villa,Aguascalientes,Centronorte,79,h,premier
+714,Indira Hermelinda Solorzano Valladares,Durango,Noroeste,39,m,premier
+715,Lic. Trinidad Bétancourt,Chihuahua,Noreste,50,h,premier
+716,Ana María Colón,Tlaxcala,Oriente,31,m,premier
+717,Dr. Modesto Arreola,Aguascalientes,Centronorte,23,h,comercial
+718,María Ocampo,Aguascalientes,Centronorte,57,h,premier
+719,Juan Carlos José Núñez Regalado,Aguascalientes,Centronorte,19,h,premier
+720,Alfonso José Carlos Altamirano,Tamaulipas,Noreste,60,m,comercial
+721,Ilse Urías Berríos,Sonora,Noroeste,74,m,premier
+722,Yeni Palomo,Quintana Roo,Sureste,26,h,advance
+723,Sara Gutiérrez,Guanajuato,Centronorte,31,m,comercial
+724,Julio César Julio César Reyna Carreón,Durango,Noroeste,29,m,advance
+725,Irma Carmen Esquivel,Nuevo León,Noreste,56,h,advance
+726,Andrea Barragán Aguirre,Tabasco,Sureste,49,h,premier
+727,Germán Delgadillo,Nayarit,Occidente,77,m,premier
+728,Nicolás Alarcón Luevano,Querétaro,Centronorte,79,m,comercial
+729,Víctor Quiñónez Vázquez,Michoacán de Ocampo,Occidente,41,m,premier
+730,Luis Manuel León,Nuevo León,Noreste,53,h,comercial
+731,Catalina Cuellar,Durango,Noroeste,66,m,premier
+732,Anel Soledad Concepción Quintanilla,Baja California Sur,Noroeste,29,h,advance
+733,Bernabé José Campos Hernádez,México,Centrosur,48,h,premier
+734,Sra. Patricia Barraza,Durango,Noroeste,41,h,comercial
+735,Miguel Villanueva,Baja California,Noroeste,73,h,comercial
+736,Enrique Luis Manuel Segura Marín,Guerrero,Suroeste,69,h,comercial
+737,Sr. Gabino Jiménez,Tlaxcala,Oriente,31,h,comercial
+738,Ángela Guerrero Garibay,Guanajuato,Centronorte,61,h,comercial
+739,Nicolás Mateo Ramírez,Tamaulipas,Noreste,20,h,premier
+740,Espartaco Crespo,Coahuila de Zaragoza,Noreste,62,m,comercial
+741,Reina Peres Reynoso,Oaxaca,Suroeste,53,h,advance
+742,Alta  Gracia Emilia Gurule Matías,Chiapas,Suroeste,19,m,comercial
+743,Natalia Salma Vela,Aguascalientes,Centronorte,53,h,comercial
+744,Sra. María Teresa Limón,Nuevo León,Noreste,38,m,premier
+745,Benito Héctor Puente Mota,Oaxaca,Suroeste,60,m,comercial
+746,Gerardo Gaona Armas,Veracruz de Ignacio de la Llave,Oriente,46,m,comercial
+747,Leonel Maya,Chihuahua,Noreste,85,h,advance
+748,Srita. Irma Arce,Colima,Occidente,21,m,comercial
+749,Sofía Ángela Aguilera,México,Centrosur,82,m,comercial
+750,Irma Cortez,Aguascalientes,Centronorte,68,m,advance
+751,Rosario Ilse Bustamante,Baja California,Noroeste,84,m,comercial
+752,Nayeli Itzel Maldonado,Oaxaca,Suroeste,64,m,advance
+753,César Luis Mares Meraz,Hidalgo,Centrosur,46,m,premier
+754,Sr. Leonardo Cavazos,Guanajuato,Centronorte,75,m,premier
+755,Patricia Téllez Mares,San Luis Potosí,Centronorte,73,h,premier
+756,Eugenia Ramos,Guerrero,Suroeste,80,m,comercial
+757,Bernardo Griego Bustamante,Yucatán,Sureste,81,h,premier
+758,Sara Malave,Sonora,Noroeste,85,m,premier
+759,Rodolfo Fernando Valdivia,Quintana Roo,Sureste,57,h,premier
+760,Magdalena Leyva Loya,Chiapas,Suroeste,50,h,premier
+761,Irma Sauceda,Veracruz de Ignacio de la Llave,Oriente,79,m,premier
+762,Julia Armas,Morelos,Centrosur,40,m,comercial
+763,Miguel González,Oaxaca,Suroeste,78,h,premier
+764,Lic. Gerónimo Villareal,Distrito Federal,Centrosur,80,m,advance
+765,Jorge Reyna,Oaxaca,Suroeste,83,m,premier
+766,Jerónimo Mojica,Nuevo León,Noreste,68,h,premier
+767,Irene Rico Ponce,Baja California,Noroeste,80,m,advance
+768,Ana María Caridad Ulloa,Oaxaca,Suroeste,32,h,advance
+769,Ana Quesada,Quintana Roo,Sureste,76,m,comercial
+770,Noemí Liliana Aponte,México,Centrosur,65,h,premier
+771,Bernabé León,México,Centrosur,65,m,advance
+772,Gregorio Ojeda Rodríquez,Tamaulipas,Noreste,35,m,comercial
+773,José Eduardo Abel Maestas,Campeche,Sureste,43,m,premier
+774,Hernán César Robledo Cornejo,Colima,Occidente,36,m,advance
+775,Lic. Guillermina Leal,Nayarit,Occidente,76,m,comercial
+776,Irma Treviño Aguayo,Sinaloa,Noroeste,39,m,comercial
+777,Martha Cotto Holguín,Coahuila de Zaragoza,Noreste,50,h,comercial
+778,Alonso Zavala,Distrito Federal,Centrosur,70,m,comercial
+779,Ruby Adela Aponte,Zacatecas,Centronorte,48,h,advance
+780,José Manuél Portillo Mireles,Colima,Occidente,31,m,comercial
+781,Débora Hilda Martínez,Coahuila de Zaragoza,Noreste,34,h,advance
+782,Víctor Velázquez,Baja California Sur,Noroeste,52,m,comercial
+783,María Elena Elvia Puente,Zacatecas,Centronorte,61,h,comercial
+784,Inés Olivia Rivas,Yucatán,Sureste,61,m,advance
+785,Carlota Soledad Corrales Villalpando,Aguascalientes,Centronorte,26,h,advance
+786,Marco Antonio Uriel León Jasso,Puebla,Oriente,45,m,premier
+787,Tomás de León Quintanilla,Guerrero,Suroeste,75,m,premier
+788,Eric Esteban Limón,Sonora,Noroeste,35,h,premier
+789,Pablo Jaimes,San Luis Potosí,Centronorte,35,h,comercial
+790,Jaime Barrios Rendón,Chihuahua,Noreste,62,h,premier
+791,Francisco Javier Alonso Aguilar Valdez,Quintana Roo,Sureste,45,m,comercial
+792,Dra. Andrea Burgos,Guanajuato,Centronorte,18,h,comercial
+793,Lic. Noemí Armas,Nuevo León,Noreste,71,m,advance
+794,Fidel Jacobo Carrero,Coahuila de Zaragoza,Noreste,46,m,premier
+795,Ricardo Óliver Pabón Bravo,Querétaro,Centronorte,76,m,premier
+796,Martha Crespo Corona,Jalisco,Occidente,83,h,advance
+797,Flavio Aldo Mondragón Vásquez,Aguascalientes,Centronorte,45,h,comercial
+798,Maximiliano Carlos Huerta Beltrán,Guerrero,Suroeste,71,m,advance
+799,Vicente Emilio Alcala Cervántez,Chihuahua,Noreste,21,m,comercial
+800,Pedro Flavio Rico Cazares,Baja California Sur,Noroeste,30,h,advance
+801,Perla Alma Carreón,México,Centrosur,80,m,premier
+802,Sr. Alejandro Cortés,Oaxaca,Suroeste,42,h,premier
+803,Angélica Ofelia Cortez,Oaxaca,Suroeste,55,m,comercial
+804,José Carlos Benito Solano,Durango,Noroeste,19,h,comercial
+805,Lic. Armando Blanco,Aguascalientes,Centronorte,43,h,premier
+806,Srita. Inés Almanza,Yucatán,Sureste,19,h,comercial
+807,Emilio Burgos,Baja California Sur,Noroeste,77,h,comercial
+808,Judith Ariadna Montes Leyva,Quintana Roo,Sureste,79,m,comercial
+809,Angélica Gaona Bustamante,México,Centrosur,81,m,advance
+810,Francisco Domínguez,Sonora,Noroeste,19,h,comercial
+811,Yeni María Eugenia Samaniego,San Luis Potosí,Centronorte,31,h,advance
+812,Elisa Ana Soria,Zacatecas,Centronorte,25,m,advance
+813,Sra. Hilda Escalante,Guerrero,Suroeste,65,h,advance
+814,Gerardo Aguirre Maya,Sonora,Noroeste,43,m,premier
+815,Ing. Óscar Vásquez,Zacatecas,Centronorte,52,m,comercial
+816,Claudio Elizondo,Yucatán,Sureste,31,m,comercial
+817,Arcelia Arcelia Pelayo Valenzuela,México,Centrosur,45,m,comercial
+818,Genaro Jaime Noriega Ocasio,Colima,Occidente,66,h,comercial
+819,Irene Sepúlveda,Nayarit,Occidente,22,h,comercial
+820,Dr. Felix Saiz,Veracruz de Ignacio de la Llave,Oriente,76,h,comercial
+821,Hernán Godínez,Quintana Roo,Sureste,30,m,advance
+822,Ana María Isabel de Anda Salgado,Distrito Federal,Centrosur,77,h,premier
+823,Lic. Benito Menéndez,Hidalgo,Centrosur,81,m,advance
+824,Arcelia Irma Romo Miramontes,Querétaro,Centronorte,51,m,premier
+825,Leonardo Guardado Mayorga,Puebla,Oriente,77,m,advance
+826,Miriam Rosa Noriega Roque,Veracruz de Ignacio de la Llave,Oriente,80,m,advance
+827,Reynaldo Mariano Díaz Benavídez,Distrito Federal,Centrosur,75,m,premier
+828,Aurelio Valverde,Chihuahua,Noreste,32,m,advance
+829,Leonel José Manuél Contreras,Tamaulipas,Noreste,39,m,comercial
+830,Ing. Rosario Pineda,Zacatecas,Centronorte,50,m,premier
+831,Rodolfo Luis Manuel Casárez Cotto,Yucatán,Sureste,61,m,comercial
+832,Lourdes Maya,Distrito Federal,Centrosur,82,h,premier
+833,Ramón Patricio Partida,Coahuila de Zaragoza,Noreste,28,h,premier
+834,María Eugenia Reyes Caballero,Baja California,Noroeste,79,h,premier
+835,Jacobo Mariano Abreu Alba,San Luis Potosí,Centronorte,78,m,premier
+836,Ilse Miriam Piña Mota,Guerrero,Suroeste,85,h,advance
+837,Lilia Amanda Tejeda,Oaxaca,Suroeste,27,m,premier
+838,Israel Ceballos Ruiz,Durango,Noroeste,24,h,comercial
+839,Itzel Luevano Toro,Distrito Federal,Centrosur,39,m,comercial
+840,Lic. Genaro Carrillo,Campeche,Sureste,56,h,premier
+841,Zeferino Clemente Vélez,Nayarit,Occidente,48,h,advance
+842,Débora Lucía Leyva,Durango,Noroeste,37,h,premier
+843,Laura Helena Vásquez,Coahuila de Zaragoza,Noreste,81,m,advance
+844,Estela Yolanda Alfaro Velázquez,Durango,Noroeste,44,h,advance
+845,Horacio Abrego Fajardo,Sinaloa,Noroeste,59,m,premier
+846,Guadalupe María José Benavídez,Nuevo León,Noreste,29,h,premier
+847,Ramiro Francisco Piña Gollum,Tlaxcala,Oriente,60,m,advance
+848,Helena Muñoz,Sonora,Noroeste,60,m,comercial
+849,Lucas Gonzales,Chiapas,Suroeste,38,h,premier
+850,Salma Ordóñez Velázquez,Guanajuato,Centronorte,41,h,comercial
+851,Julia Apodaca,Coahuila de Zaragoza,Noreste,70,h,comercial
+852,Arcelia Echeverría de la Rosa,Distrito Federal,Centrosur,63,m,advance
+853,Esmeralda Cervántez,Chiapas,Suroeste,77,h,comercial
+854,Wendolin Débora Luevano Montez,Puebla,Oriente,77,h,comercial
+855,Reynaldo Jerónimo Guajardo Bustamante,Sonora,Noroeste,23,m,advance
+856,Darío Daniel Cazares,Baja California,Noroeste,60,h,premier
+857,Lic. José Carlos Zayas,Zacatecas,Centronorte,63,h,comercial
+858,Noemí Burgos Tovar,Chiapas,Suroeste,70,h,advance
+859,Andrea Gallardo,Chihuahua,Noreste,52,h,advance
+860,Clemente Casillas Caballero,Jalisco,Occidente,32,m,advance
+861,Leonel Espartaco Alonzo,Puebla,Oriente,67,h,advance
+862,Dra. Bianca Chapa,San Luis Potosí,Centronorte,68,m,premier
+863,Fabiola Marisol Lebrón,Oaxaca,Suroeste,59,h,advance
+864,Lucas Garica,Tabasco,Sureste,55,m,advance
+865,Elias Modesto Vanegas,Coahuila de Zaragoza,Noreste,55,m,comercial
+866,Mercedes Rubio,Guerrero,Suroeste,24,h,comercial
+867,Sra. Aurora Riojas,Aguascalientes,Centronorte,45,h,comercial
+868,Cornelio Lucas Casillas Serna,México,Centrosur,29,m,comercial
+869,Lilia Lorena de la Rosa Bermúdez,Zacatecas,Centronorte,81,m,advance
+870,Nicolás Humberto Gil Grijalva,Tabasco,Sureste,31,m,premier
+871,Beatriz de la Fuente,Guanajuato,Centronorte,20,h,comercial
+872,Juana Indira Tovar Gurule,Chiapas,Suroeste,38,m,comercial
+873,Sra. Ángela Caldera,Tlaxcala,Oriente,51,h,comercial
+874,Gilberto Zacarías Rosado,Tabasco,Sureste,20,m,premier
+875,Josefina Estefanía Carrero,Chihuahua,Noreste,41,h,comercial
+876,Aurelio Aldo Tirado Leiva,San Luis Potosí,Centronorte,55,h,advance
+877,Raquel Virginia Alcántar Carrión,Sonora,Noroeste,80,h,advance
+878,Lic. Delia Cedillo,Durango,Noroeste,83,m,advance
+879,Sr. Eloy Pedroza,Oaxaca,Suroeste,56,m,comercial
+880,Alfonso Gregorio Serrano,Colima,Occidente,69,m,comercial
+881,Alejandro Gregorio Escamilla,Zacatecas,Centronorte,62,m,comercial
+882,Ing. Catalina Mares,Hidalgo,Centrosur,45,m,comercial
+883,Gabriel Amador Tirado,Coahuila de Zaragoza,Noreste,22,h,premier
+884,Miguel Darío Solís Canales,Querétaro,Centronorte,51,h,comercial
+885,Timoteo Campos Pulido,Baja California,Noroeste,29,m,premier
+886,Srita. Beatriz Corrales,Tlaxcala,Oriente,31,h,advance
+887,Omar Sáenz Treviño,Jalisco,Occidente,56,m,comercial
+888,Teresa Anabel Valle Menchaca,Morelos,Centrosur,64,m,comercial
+889,Minerva María Ramírez de la Rosa,Yucatán,Sureste,32,h,advance
+890,Wilfrido Alejandro Domínguez Garica,Michoacán de Ocampo,Occidente,61,m,comercial
+891,Yolanda María José Ureña,Chihuahua,Noreste,19,h,advance
+892,Dra. Guadalupe Ontiveros,Sinaloa,Noroeste,42,h,advance
+893,Sr. Antonio Parra,Durango,Noroeste,67,m,premier
+894,Espartaco Páez,Tlaxcala,Oriente,76,m,comercial
+895,Daniela Arce,Sonora,Noroeste,35,h,advance
+896,Verónica Sosa Calderón,Tamaulipas,Noreste,26,m,comercial
+897,María Guajardo,Hidalgo,Centrosur,84,h,comercial
+898,Ing. Aida de la O,Durango,Noroeste,78,m,comercial
+899,José Manuél Anguiano,Sinaloa,Noroeste,80,m,premier
+900,Beatriz Nancy Urrutia,Sonora,Noroeste,50,m,premier
+901,Marisol Gastélum,Coahuila de Zaragoza,Noreste,64,m,comercial
+902,Carmen Tijerina,Sonora,Noroeste,66,h,comercial
+903,Francisco Javier Serna,Coahuila de Zaragoza,Noreste,34,h,comercial
+904,María Aguilar,Nayarit,Occidente,84,h,comercial
+905,Karina Lerma,Campeche,Sureste,22,h,premier
+906,Javier José Emilio Tórrez Tello,Tamaulipas,Noreste,74,m,advance
+907,Emilio Cotto,Morelos,Centrosur,77,h,premier
+908,Andrés Guillen,Sinaloa,Noroeste,77,h,comercial
+909,Alonso Sierra Soto,Jalisco,Occidente,18,m,comercial
+910,Arturo Gonzalo Luna,México,Centrosur,54,m,advance
+911,Ernesto Bermúdez Zavala,Puebla,Oriente,82,h,comercial
+912,Lic. Víctor Pelayo,Oaxaca,Suroeste,47,h,advance
+913,Débora de la O,Nuevo León,Noreste,32,m,premier
+914,Gabino Camarillo,Chiapas,Suroeste,51,h,premier
+915,Karina Gaona Valle,Puebla,Oriente,35,m,comercial
+916,Nicolás Alfonso Valdez Ruelas,Nayarit,Occidente,74,h,advance
+917,Victoria Gracia,Sonora,Noroeste,46,m,comercial
+918,Lic. Rodrigo Sandoval,Yucatán,Sureste,47,h,comercial
+919,Bruno Jorge Gurule Tijerina,Sonora,Noroeste,62,h,comercial
+920,María José Citlali Barrientos,Durango,Noroeste,22,h,advance
+921,Leonardo Berríos Tamayo,Hidalgo,Centrosur,67,m,comercial
+922,Noemí Marisela Cisneros,México,Centrosur,27,h,premier
+923,Dr. Carlos de León,Guanajuato,Centronorte,22,h,advance
+924,Ing. Concepción Granados,Nuevo León,Noreste,58,h,comercial
+925,Abelardo Luis Manuel Barajas Henríquez,Morelos,Centrosur,19,m,premier
+926,Miguel Aponte,Puebla,Oriente,79,h,premier
+927,Jacobo Manuel Cervantes Perales,Tlaxcala,Oriente,33,m,comercial
+928,Lic. Evelio Madrigal,Hidalgo,Centrosur,38,h,premier
+929,Ricardo Haro,Sonora,Noroeste,52,h,comercial
+930,Teodoro Vicente Venegas Tórrez,Durango,Noroeste,55,m,comercial
+931,Sra. Delia Montemayor,Oaxaca,Suroeste,40,m,premier
+932,Rodolfo Nájera,Campeche,Sureste,75,h,advance
+933,Ana María Elvia Samaniego Figueroa,Sinaloa,Noroeste,60,m,advance
+934,Sra. Alma Garza,Michoacán de Ocampo,Occidente,24,m,advance
+935,Miguel Rolando Urrutia,Distrito Federal,Centrosur,47,m,comercial
+936,Arcelia Vázquez Maestas,San Luis Potosí,Centronorte,80,m,premier
+937,Elena Angulo,Baja California Sur,Noroeste,75,h,premier
+938,Emilio Meza,Coahuila de Zaragoza,Noreste,24,m,premier
+939,Hernán Benavides Patiño,Aguascalientes,Centronorte,48,m,advance
+940,Tomás Jimínez Almanza,Oaxaca,Suroeste,22,h,premier
+941,Isabel Dueñas Corrales,Tabasco,Sureste,26,h,premier
+942,Julio Maya,Durango,Noroeste,57,h,advance
+943,Joaquín Quiñones,Guerrero,Suroeste,80,m,premier
+944,Liliana Peña Puente,Campeche,Sureste,85,h,premier
+945,Antonia Rocío Campos,Michoacán de Ocampo,Occidente,40,h,premier
+946,Carlota Cepeda Aguirre,Guerrero,Suroeste,75,h,comercial
+947,Rufino Terrazas,Chihuahua,Noreste,19,m,comercial
+948,Iván Almonte Lebrón,Baja California,Noroeste,32,m,premier
+949,Reina Carla Gollum,Tabasco,Sureste,71,h,advance
+950,Eloy Armando Llamas Verdugo,México,Centrosur,62,m,premier
+951,Clemente Casas,Guanajuato,Centronorte,38,h,premier
+952,Ivonne Acevedo Cardona,Campeche,Sureste,20,m,advance
+953,Darío Hurtado,Baja California,Noroeste,81,h,comercial
+954,Mario Bernardo Zepeda,Chihuahua,Noreste,82,m,premier
+955,Georgina Esparta Cuellar,México,Centrosur,18,m,premier
+956,Concepción Lucía Pedraza Garica,Tabasco,Sureste,42,h,advance
+957,Manuel Peña,Chiapas,Suroeste,21,h,advance
+958,Ramón Caballero Nájera,México,Centrosur,49,m,comercial
+959,Sr. Mauricio Bustamante,Michoacán de Ocampo,Occidente,36,m,premier
+960,Jacinto Carlos Quezada Llamas,Michoacán de Ocampo,Occidente,85,h,comercial
+961,Esther Mónica Moreno Téllez,Morelos,Centrosur,60,h,comercial
+962,Natalia Valles,Sinaloa,Noroeste,24,m,comercial
+963,Claudio Leonardo Marroquín Villaseñor,Guerrero,Suroeste,41,h,comercial
+964,Jaime Samuel Samaniego Collado,Hidalgo,Centrosur,29,m,comercial
+965,Cristian Andrés Palacios Toro,Durango,Noroeste,24,h,advance
+966,Liliana Esperanza Suárez Sanches,Aguascalientes,Centronorte,33,m,premier
+967,Patricia Prieto Morales,Baja California,Noroeste,60,m,advance
+968,Abraham Hernán Valdez,Hidalgo,Centrosur,83,m,comercial
+969,Federico Corral Salas,Michoacán de Ocampo,Occidente,60,m,premier
+970,Esperanza Luz Lucio Zaragoza,Baja California,Noroeste,31,m,comercial
+971,Eva Quiñones,Zacatecas,Centronorte,39,m,comercial
+972,Sra. Ana María Tapia,Tamaulipas,Noreste,43,m,comercial
+973,Sara Rosario Cornejo,Tabasco,Sureste,26,m,advance
+974,Rosalia Aguilera,Tamaulipas,Noreste,18,h,advance
+975,Sara Escobedo,San Luis Potosí,Centronorte,78,h,advance
+976,Socorro Esparta Córdova Orosco,Chihuahua,Noreste,53,h,premier
+977,Humberto Felipe Cavazos,Morelos,Centrosur,40,m,premier
+978,Sofía Carla Galván,Guerrero,Suroeste,80,m,premier
+979,Sra. Débora Aparicio,Oaxaca,Suroeste,51,m,premier
+980,Dr. Timoteo Gurule,Tlaxcala,Oriente,81,m,comercial
+981,Dr. Tomás Aguilera,Yucatán,Sureste,85,h,comercial
+982,Vicente Barreto,Nuevo León,Noreste,45,h,advance
+983,Víctor Orosco,Chiapas,Suroeste,45,m,comercial
+984,Wilfrido Luis Miguel Suárez Otero,Querétaro,Centronorte,48,h,comercial
+985,Tomás Jesús Curiel Reynoso,Guerrero,Suroeste,55,h,advance
+986,Gregorio Tovar Gamez,Yucatán,Sureste,71,m,comercial
+987,Aurelio Samuel Ochoa Sierra,Jalisco,Occidente,39,m,premier
+988,Lic. Julio César Perea,Jalisco,Occidente,79,h,advance
+989,Zoé Gloria Madera Barrientos,Michoacán de Ocampo,Occidente,74,m,advance
+990,Sra. Carmen Amador,Distrito Federal,Centrosur,27,h,premier
+991,Leonardo Arreola Quintero,Baja California,Noroeste,36,h,comercial
+992,Nicolás Galindo Bravo,Tabasco,Sureste,50,h,advance
+993,Javier Humberto Espinoza Aguilera,Chihuahua,Noreste,78,m,premier
+994,Alejandro Salcido Negrete,Hidalgo,Centrosur,76,m,premier
+995,Agustín Cordero,Puebla,Oriente,30,h,comercial
+996,Hermelinda Ana María Torres,Yucatán,Sureste,48,h,comercial
+997,Jesús Aranda Muñiz,Baja California,Noroeste,62,m,advance
+998,Emiliano Rael,Nuevo León,Noreste,52,h,advance
+999,Alfredo Héctor Arevalo Villa,México,Centrosur,45,m,comercial
+1000,Bernabé José Luis Macías,Hidalgo,Centrosur,64,h,premier

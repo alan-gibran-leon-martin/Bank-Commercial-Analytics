@@ -1,0 +1,67 @@
+IDSucursal,NombreSucursal,Estado,Region,TipoSucursal,GerenciaRegional,Activa
+1,Sucursal Centro,Tijuana,Baja California,Noroeste,Principal,Norte,True
+2,Sucursal Zona Rio,Tijuana,Baja California,Noroeste,Secundaria,Norte,True
+3,Sucursal Playas,Tijuana,Baja California,Noroeste,Secundaria,Norte,True
+4,Sucursal Otay,Tijuana,Baja California,Noroeste,Secundaria,Norte,True
+5,Sucursal La Paz,La Paz,Baja California Sur,Noroeste,Principal,Norte,True
+6,Sucursal Malecon,La Paz,Baja California Sur,Noroeste,Secundaria,Norte,True
+7,Sucursal Palmas,Los Cabos,Baja California Sur,Noroeste,Secundaria,Norte,True
+8,Sucursal Hermosillo,Hermosillo,Sonora,Noroeste,Principal,Norte,True
+9,Sucursal Navojoa,Navojoa,Sonora,Noroeste,Secundaria,Norte,True
+10,Sucursal Culiacan,Culiacan,Sinaloa,Noroeste,Principal,Norte,True
+11,Sucursal Mazatlan,Mazatlan,Sinaloa,Noroeste,Secundaria,Norte,True
+12,Sucursal Durango,Durango,Durango,Noroeste,Principal,Norte,True
+13,Sucursal Juarez,Ciudad Juarez,Chihuahua,Noreste,Principal,Noreste,True
+14,Sucursal Centro,Chihuahua,Chihuahua,Noreste,Secundaria,Noreste,True
+15,Sucursal Satelite,Chihuahua,Chihuahua,Noreste,Secundaria,Noreste,True
+16,Sucursal Saltillo,Saltillo,Coahuila de Zaragoza,Noreste,Principal,Noreste,True
+17,Sucursal Torreon,Torreon,Coahuila de Zaragoza,Noreste,Secundaria,Noreste,True
+18,Sucursal Monterrey,Monterrey,Nuevo Leon,Noreste,Principal,Noreste,True
+19,Sucursal San Pedro,San Pedro Garza Garcia,Nuevo Leon,Noreste,Secundaria,Noreste,True
+20,Sucursal Guadalupe,Guadalupe,Nuevo Leon,Noreste,Secundaria,Noreste,True
+21,Sucursal Victoria,Ciudad Victoria,Tamaulipas,Noreste,Principal,Noreste,True
+22,Sucursal Tampico,Tampico,Tamaulipas,Noreste,Secundaria,Noreste,True
+23,Sucursal Reynosa,Reynosa,Tamaulipas,Noreste,Secundaria,Noreste,True
+24,Sucursal Tepic,Tepic,Nayarit,Occidente,Principal,Occidente,True
+25,Sucursal Guadalajara,Guadalajara,Jalisco,Occidente,Principal,Occidente,True
+26,Sucursal Zapopan,Zapopan,Jalisco,Occidente,Secundaria,Occidente,True
+27,Sucursal Puerto Vallarta,Puerto Vallarta,Jalisco,Occidente,Secundaria,Occidente,True
+28,Sucursal Colima,Colima,Colima,Occidente,Principal,Occidente,True
+29,Sucursal Morelia,Morelia,Michoacan de Ocampo,Occidente,Principal,Occidente,True
+30,Sucursal Uruapan,Uruapan,Michoacan de Ocampo,Occidente,Secundaria,Occidente,True
+31,Sucursal Puebla,Puebla,Puebla,Oriente,Principal,Centro,True
+32,Sucursal Angelopolis,Angelopolis,Puebla,Oriente,Secundaria,Centro,True
+33,Sucursal Cholula,Cholula,Puebla,Oriente,Secundaria,Centro,True
+34,Sucursal Tlaxcala,Tlaxcala,Tlaxcala,Oriente,Principal,Centro,True
+35,Sucursal Xalapa,Xalapa,Veracruz de Ignacio de la Llave,Oriente,Principal,Centro,True
+36,Sucursal Veracruz,Veracruz,Veracruz de Ignacio de la Llave,Oriente,Secundaria,Centro,True
+37,Sucursal Aguascalientes,Aguascalientes,Aguascalientes,Centronorte,Principal,Centro,True
+38,Sucursal Leon,Leon,Guanajuato,Centronorte,Principal,Centro,True
+39,Sucursal Guanajuato,Guanajuato,Guanajuato,Centronorte,Secundaria,Centro,True
+40,Sucursal Irapuato,Irapuato,Guanajuato,Centronorte,Secundaria,Centro,True
+41,Sucursal Queretaro,Queretaro,Queretaro,Centronorte,Principal,Centro,True
+42,Sucursal Juriquilla,Juriquilla,Queretaro,Centronorte,Secundaria,Centro,True
+43,Sucursal San Luis Potosi,San Luis Potosi,San Luis Potosi,Centronorte,Principal,Centro,True
+44,Sucursal Zacatecas,Zacatecas,Zacatecas,Centronorte,Principal,Centro,True
+45,Sucursal Roma,Ciudad de Mexico,Distrito Federal,Centrosur,Principal,Metropolitana,True
+46,Sucursal Polanco,Ciudad de Mexico,Distrito Federal,Centrosur,Secundaria,Metropolitana,True
+47,Sucursal Santa Fe,Ciudad de Mexico,Distrito Federal,Centrosur,Secundaria,Metropolitana,True
+48,Sucursal Insurgentes,Ciudad de Mexico,Distrito Federal,Centrosur,Secundaria,Metropolitana,True
+49,Sucursal Toluca,Toluca,Mexico,Centrosur,Principal,Metropolitana,True
+50,Sucursal Ecatepec,Ecatepec,Mexico,Centrosur,Secundaria,Metropolitana,True
+51,Sucursal Cuernavaca,Cuernavaca,Morelos,Centrosur,Principal,Metropolitana,True
+52,Sucursal Pachuca,Pachuca,Hidalgo,Centrosur,Principal,Metropolitana,True
+53,Sucursal Acapulco,Acapulco,Guerrero,Suroeste,Principal,Sur,True
+54,Sucursal Zihuatanejo,Zihuatanejo,Guerrero,Suroeste,Secundaria,Sur,True
+55,Sucursal Oaxaca,Oaxaca,Oaxaca,Suroeste,Principal,Sur,True
+56,Sucursal Puerto Escondido,Puerto Escondido,Oaxaca,Suroeste,Secundaria,Sur,True
+57,Sucursal Tuxtla Gutierrez,Tuxtla Gutierrez,Chiapas,Suroeste,Principal,Sur,True
+58,Sucursal San Cristobal,San Cristobal de las Casas,Chiapas,Suroeste,Secundaria,Sur,True
+59,Sucursal Tapachula,Tapachula,Chiapas,Suroeste,Secundaria,Sur,True
+60,Sucursal Campeche,Campeche,Campeche,Sureste,Principal,Sureste,True
+61,Sucursal Cancun,Cancun,Quintana Roo,Sureste,Principal,Sureste,True
+62,Sucursal Playa del Carmen,Playa del Carmen,Quintana Roo,Sureste,Secundaria,Sureste,True
+63,Sucursal Chetumal,Chetumal,Quintana Roo,Sureste,Secundaria,Sureste,True
+64,Sucursal Villahermosa,Villahermosa,Tabasco,Sureste,Principal,Sureste,True
+65,Sucursal Merida,Merida,Yucatan,Sureste,Principal,Sureste,True
+66,Sucursal Progreso,Progreso,Yucatan,Sureste,Secundaria,Sureste,True
